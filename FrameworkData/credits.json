@@ -1,0 +1,36 @@
+{
+  "title": "致谢与开源素材署名",
+  "subtitle": "感谢所有开源字体、图标与 3D 创作者，让这片小宇宙得以温暖呈现。",
+  "items": [
+    {
+      "category": "3D 模型与星球素材",
+      "planet": "车库",
+      "work": "1990 Fatboy inspired Cruiser Motorcycle",
+      "author": "Alpha One (@alpha_0816)",
+      "sourceUrl": "https://sketchfab.com/3d-models/1990-fatboy-inspired-cruiser-motorcycle-a38557914e324e418a407071eaedf6ec",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "改编为「印第安侦察兵」主角摩托（重塑车架、前叉、油箱、贴花、清漆与玩偶摆件）。"
+    },
+    {
+      "category": "中文字体",
+      "planet": "全站共用",
+      "work": "霞鹜文楷（LXGW WenKai）",
+      "author": "LXGW（落霞孤鹜）",
+      "sourceUrl": "https://github.com/lxgw/LxgwWenKai",
+      "license": "SIL OFL 1.1",
+      "licenseUrl": "https://scripts.sil.org/OFL",
+      "notes": "全站绘本界面、物件卡片与简版简历所使用的手写楷体字库（含子集化 WOFF2）。"
+    },
+    {
+      "category": "界面图标",
+      "planet": "全站共用",
+      "work": "Lucide Icons",
+      "author": "Lucide Contributors",
+      "sourceUrl": "https://lucide.dev",
+      "license": "ISC License",
+      "licenseUrl": "https://github.com/lucide-icons/lucide/blob/main/LICENSE",
+      "notes": "HUD 导航、交互气泡、音量与简历联络方式所使用的线条图标。"
+    }
+  ]
+}

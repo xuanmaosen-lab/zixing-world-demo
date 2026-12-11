@@ -1,0 +1,79 @@
+{
+  "id": "dojo",
+  "folderName": "Dojo",
+  "displayName": "道场",
+  "tagline": "从小习武：剑道、散打擂台、拳击沙袋与自宅健身角。",
+  "sceneName": "Planet_dojo",
+  "bundleName": "planet_dojo.bundle",
+  "radius": 42.0,
+  "outfitId": "cyan_jacket",
+  "bgmMood": "warm",
+  "status": "ready",
+  "items": [
+    {
+      "id": "dojo_kendo_zone",
+      "title": "剑道场与护具台",
+      "category": "运动 · 剑道",
+      "summary": "剑道河南省队成员：一柄竹刀、一套护具，练的是专注与气合。",
+      "imagePlaceholder": "剑道护具、竹刀与训练照片 · 待补",
+      "paragraphs": [
+        "从小习武，后来走进剑道场。每次穿戴好面、甲、垂，双手握稳竹刀，世界都会安静下来。",
+        "点击木架旁的竹刀可以挥出一次「面」斩击。具体练习年份、比赛与证书照片待后续补齐。"
+      ],
+      "timeline": [
+        { "date": "头衔", "text": "剑道河南省队成员" },
+        { "date": "待补", "text": "剑道训练现场、护具与比赛照片" }
+      ]
+    },
+    {
+      "id": "dojo_sanda_ring",
+      "title": "散打擂台",
+      "category": "运动 · 散打",
+      "summary": "散打国家二级运动员、散打二级裁判：站上擂台，也执裁擂台。",
+      "imagePlaceholder": "散打比赛与执裁现场照片 · 待补",
+      "paragraphs": [
+        "从小习武的底色，在散打擂台上化成步法、距离感与冷静判断。",
+        "既是散打国家二级运动员，也考取了散打二级裁判，从选手和裁判两个视角看懂对抗。比赛与执裁实拍待补。"
+      ],
+      "timeline": [
+        { "date": "运动员", "text": "散打国家二级运动员" },
+        { "date": "裁判", "text": "散打二级裁判" },
+        { "date": "待补", "text": "比赛与裁判执裁现场照片" }
+      ]
+    },
+    {
+      "id": "dojo_punching_bag",
+      "title": "拳击沙袋区",
+      "category": "运动 · 拳击",
+      "summary": "点击沙袋出拳连击，把精力都打进清脆的节奏里。",
+      "imagePlaceholder": "拳套与沙袋训练照片 · 待补",
+      "paragraphs": [
+        "一根悬吊重沙袋，是释放压力与保持爆发力最直接的方式。点击沙袋可以体验连击摇摆反馈。",
+        "拳击训练记录、装备细节与实拍照片待后续补齐。"
+      ],
+      "timeline": [
+        { "date": "互动", "text": "点击沙袋触发摆动与连击反馈" },
+        { "date": "待补", "text": "拳套装备与训练实拍照片" }
+      ]
+    },
+    {
+      "id": "dojo_home_gym",
+      "title": "自宅小健身区",
+      "category": "运动 · 健身",
+      "summary": "划船机、动感单车与反光电镀银色哑铃架，还原家里搭过的小健身房。",
+      "imagePlaceholder": "自宅小健身房布置与训练照 · 待补",
+      "paragraphs": [
+        "按自己家里搭过的小健身房布置：一台划船机、一台脚蹬动感单车，还有一排亮闪闪的反光电镀哑铃。",
+        "墙上挂着留给训练照与阶段记录的相框，实拍照片筛选后替换进这里。"
+      ],
+      "timeline": [
+        { "date": "器械", "text": "划船机 · 动感单车 · 反光电镀哑铃" },
+        { "date": "待补", "text": "自宅健身房实拍与训练墙照片" }
+      ]
+    }
+  ],
+  "signposts": [
+    { "id": "dojo_to_badminton", "label": "路牌 · 前往羽毛球", "targetPlanetId": "badminton" },
+    { "id": "dojo_to_zixing", "label": "路牌 · 返回子星", "targetPlanetId": "zixing" }
+  ]
+}

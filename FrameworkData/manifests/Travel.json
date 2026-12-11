@@ -1,0 +1,157 @@
+{
+  "id": "travel",
+  "folderName": "Travel",
+  "displayName": "旅行",
+  "tagline": "一颗插满小旗子的小地球仪，按「年-月 地点」展开旅途照片。",
+  "sceneName": "Planet_travel",
+  "bundleName": "planet_travel.bundle",
+  "radius": 42.0,
+  "outfitId": "cyan_jacket",
+  "bgmMood": "warm",
+  "status": "ready",
+  "items": [
+    {
+      "id": "travel_flag_01",
+      "title": "旅途坐标 01 · 北京",
+      "category": "地球仪插旗 · 旅途相册",
+      "summary": "点击小旗子展开旅途明信片，照片按「年-月 地点」分组（照片与文字待补）。",
+      "imagePlaceholder": "年-月 北京 · 旅途照片待补",
+      "paragraphs": [
+        "这颗星球本身是一座手绘地球仪，每一面插在陆地上的小旗子都对应一段走过的路。",
+        "照片与这段旅程的时间记录待补。"
+      ],
+      "timeline": [
+        { "date": "年-月 待补", "text": "北京 · 旅途照片分组占位" }
+      ]
+    },
+    {
+      "id": "travel_flag_02",
+      "title": "旅途坐标 02 · 中原故里",
+      "category": "地球仪插旗 · 旅途相册",
+      "summary": "从出发的地方看世界，照片按「年-月 地点」归档（待补）。",
+      "imagePlaceholder": "年-月 郑州 · 旅途照片待补",
+      "paragraphs": [
+        "每一次远行前后，都会回到这面小旗子标记的起点。",
+        "实拍照片与旅途随笔待补。"
+      ],
+      "timeline": [
+        { "date": "年-月 待补", "text": "郑州 · 旅途照片分组占位" }
+      ]
+    },
+    {
+      "id": "travel_flag_03",
+      "title": "旅途坐标 03 · 江南水乡",
+      "category": "地球仪插旗 · 旅途相册",
+      "summary": "石桥、微风与晴朗的傍晚，照片与年月待补。",
+      "imagePlaceholder": "年-月 江南 · 旅途照片待补",
+      "paragraphs": [
+        "点击小旗子，在地球仪上方弹出一张旅途明信片。",
+        "具体时间、地点细节与精选摄影作品待补。"
+      ],
+      "timeline": [
+        { "date": "年-月 待补", "text": "江南 · 旅途照片分组占位" }
+      ]
+    },
+    {
+      "id": "travel_flag_04",
+      "title": "旅途坐标 04 · 彩云之南",
+      "category": "地球仪插旗 · 旅途相册",
+      "summary": "高原晴空与环湖公路，照片与年月待补。",
+      "imagePlaceholder": "年-月 云南 · 旅途照片待补",
+      "paragraphs": [
+        "适合放慢脚步、抬头看云海的地方。",
+        "旅途照片与年份月份记录待补。"
+      ],
+      "timeline": [
+        { "date": "年-月 待补", "text": "云南 · 旅途照片分组占位" }
+      ]
+    },
+    {
+      "id": "travel_flag_05",
+      "title": "旅途坐标 05 · 川西高原",
+      "category": "地球仪插旗 · 旅途相册",
+      "summary": "雪山垭口与盘山弯道，照片与年月待补。",
+      "imagePlaceholder": "年-月 川西 · 旅途照片待补",
+      "paragraphs": [
+        "翻过山脊看到阳光洒满草坡的那一刻，就像站在这颗小星球上。",
+        "高原旅途照片与时间线待补。"
+      ],
+      "timeline": [
+        { "date": "年-月 待补", "text": "川西 · 旅途照片分组占位" }
+      ]
+    },
+    {
+      "id": "travel_flag_06",
+      "title": "旅途坐标 06 · 辽阔西北",
+      "category": "地球仪插旗 · 旅途相册",
+      "summary": "草原、湖泊与一望无际的公路，照片与年月待补。",
+      "imagePlaceholder": "年-月 西北 · 旅途照片待补",
+      "paragraphs": [
+        "风吹草低、远处雪山映在蓝天里的辽阔记忆。",
+        "精选旅拍与时间线待补。"
+      ],
+      "timeline": [
+        { "date": "年-月 待补", "text": "西北 · 旅途照片分组占位" }
+      ]
+    },
+    {
+      "id": "travel_flag_07",
+      "title": "旅途坐标 07 · 南海海岸",
+      "category": "地球仪插旗 · 旅途相册",
+      "summary": "碧海、椰风与暖金色日落，照片与年月待补。",
+      "imagePlaceholder": "年-月 海岸 · 旅途照片待补",
+      "paragraphs": [
+        "沿着海岸线慢慢骑行和吹海风的日子。",
+        "海边照片与日期分组待补。"
+      ],
+      "timeline": [
+        { "date": "年-月 待补", "text": "海岸 · 旅途照片分组占位" }
+      ]
+    },
+    {
+      "id": "travel_flag_08",
+      "title": "旅途坐标 08 · 远方群岛",
+      "category": "地球仪插旗 · 旅途相册",
+      "summary": "跨过蔚蓝海面的另一片风景，照片与年月待补。",
+      "imagePlaceholder": "年-月 远方 · 旅途照片待补",
+      "paragraphs": [
+        "地球仪上留给更多远方足迹的位置，以后走过哪里，就再插上一面新的小旗子。",
+        "照片与时间线待补。"
+      ],
+      "timeline": [
+        { "date": "年-月 待补", "text": "远方 · 旅途照片分组占位" }
+      ]
+    },
+    {
+      "id": "travel_suitcase",
+      "title": "出发的行李箱与指南针",
+      "category": "旅行地标 · 装备",
+      "summary": "随时打包出发的复古行李箱，记录每一段在路上的心情。",
+      "imagePlaceholder": "旅行随身装备照片 · 待补",
+      "paragraphs": [
+        "每一段旅程结束后，照片都会按「年-月 地点」整理到这颗小地球仪的旗帜里。",
+        "更多旅行清单与照片待补。"
+      ],
+      "timeline": [
+        { "date": "整理规则", "text": "按「年-月 地点」分组展示，去除定位信息" }
+      ]
+    }
+  ],
+  "signposts": [
+    {
+      "id": "travel_to_photography",
+      "label": "路牌 · 旅途摄影作品",
+      "targetPlanetId": "photography"
+    },
+    {
+      "id": "travel_to_garage",
+      "label": "路牌 · 回到时光车库",
+      "targetPlanetId": "garage"
+    },
+    {
+      "id": "travel_to_zixing",
+      "label": "路牌 · 返回子星",
+      "targetPlanetId": "zixing"
+    }
+  ]
+}

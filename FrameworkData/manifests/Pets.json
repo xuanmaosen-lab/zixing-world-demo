@@ -1,0 +1,133 @@
+{
+  "id": "pets",
+  "folderName": "Pets",
+  "displayName": "宠物",
+  "tagline": "一间洒满阳光的温暖小屋，住着八只小猫和两只小狗——点一只，它会跑过来蹭你。",
+  "sceneName": "Planet_pets",
+  "bundleName": "planet_pets.bundle",
+  "radius": 40.0,
+  "outfitId": "cyan_jacket",
+  "bgmMood": "warm",
+  "status": "ready",
+  "items": [
+    {
+      "id": "pet_cat_1",
+      "title": "小猫 1 号（名字待补）",
+      "category": "猫咪卡片 · 1 / 8",
+      "summary": "暖橘色条纹小猫，最爱在阳光地毯边打盹。点它一下，它会跑过来蹭你。",
+      "imagePlaceholder": "小猫 1 号实拍照片 · 待补",
+      "paragraphs": [
+        "毛孩子小屋里的第 1 位小居民，名字、品种与陪伴时光待筛选相册后补齐。",
+        "点击小屋里的它，它会迈着小碎步跑过来蹭蹭你，再次点击即可打开这张专属卡片。"
+      ],
+      "timeline": [{ "date": "待补", "text": "补充名字、性格关键词与实拍萌照" }]
+    },
+    {
+      "id": "pet_cat_2",
+      "title": "小猫 2 号（名字待补）",
+      "category": "猫咪卡片 · 2 / 8",
+      "summary": "黑白色礼服小猫，尾巴总是高高翘起。点它一下，它会跑过来蹭你。",
+      "imagePlaceholder": "小猫 2 号实拍照片 · 待补",
+      "paragraphs": [
+        "毛孩子小屋里的第 2 位小居民，名字与日常趣事待补。",
+        "每只陪伴过的小猫都在这里留有一张温暖的小卡片。"
+      ],
+      "timeline": [{ "date": "待补", "text": "补充名字与实拍照片" }]
+    },
+    {
+      "id": "pet_cat_3",
+      "title": "小猫 3 号（名字待补）",
+      "category": "猫咪卡片 · 3 / 8",
+      "summary": "蓬松奶油色小猫，爱窝在软软的圆垫里。点它一下，它会跑过来蹭你。",
+      "imagePlaceholder": "小猫 3 号实拍照片 · 待补",
+      "paragraphs": [
+        "毛孩子小屋里的第 3 位小居民，名字与照片待补。",
+        "阳光照进小屋时，它最喜欢在猫爬架旁伸懒腰。"
+      ],
+      "timeline": [{ "date": "待补", "text": "补充名字与实拍照片" }]
+    },
+    {
+      "id": "pet_cat_4",
+      "title": "小猫 4 号（名字待补）",
+      "category": "猫咪卡片 · 4 / 8",
+      "summary": "柔和雾灰色小猫，圆圆的眼睛透着好奇。点它一下，它会跑过来蹭你。",
+      "imagePlaceholder": "小猫 4 号实拍照片 · 待补",
+      "paragraphs": [
+        "毛孩子小屋里的第 4 位小居民，名字与照片待补。"
+      ],
+      "timeline": [{ "date": "待补", "text": "补充名字与实拍照片" }]
+    },
+    {
+      "id": "pet_cat_5",
+      "title": "小猫 5 号（名字待补）",
+      "category": "猫咪卡片 · 5 / 8",
+      "summary": "暖焦糖色小猫，喜欢守在猫爬架旁观察大家。点它一下，它会跑过来蹭你。",
+      "imagePlaceholder": "小猫 5 号实拍照片 · 待补",
+      "paragraphs": [
+        "毛孩子小屋里的第 5 位小居民，名字与照片待补。"
+      ],
+      "timeline": [{ "date": "待补", "text": "补充名字与实拍照片" }]
+    },
+    {
+      "id": "pet_cat_6",
+      "title": "小猫 6 号（名字待补）",
+      "category": "猫咪卡片 · 6 / 8",
+      "summary": "银灰虎斑气质的小猫，步伐轻悄悄的。点它一下，它会跑过来蹭你。",
+      "imagePlaceholder": "小猫 6 号实拍照片 · 待补",
+      "paragraphs": [
+        "毛孩子小屋里的第 6 位小居民，名字与照片待补。"
+      ],
+      "timeline": [{ "date": "待补", "text": "补充名字与实拍照片" }]
+    },
+    {
+      "id": "pet_cat_7",
+      "title": "小猫 7 号（名字待补）",
+      "category": "猫咪卡片 · 7 / 8",
+      "summary": "浅蜜桃奶茶色小猫，喜欢趴在温暖的地毯中央。点它一下，它会跑过来蹭你。",
+      "imagePlaceholder": "小猫 7 号实拍照片 · 待补",
+      "paragraphs": [
+        "毛孩子小屋里的第 7 位小居民，名字与照片待补。"
+      ],
+      "timeline": [{ "date": "待补", "text": "补充名字与实拍照片" }]
+    },
+    {
+      "id": "pet_cat_8",
+      "title": "小猫 8 号（名字待补）",
+      "category": "猫咪卡片 · 8 / 8",
+      "summary": "温柔可可色小猫，安安静静却很粘人。点它一下，它会跑过来蹭你。",
+      "imagePlaceholder": "小猫 8 号实拍照片 · 待补",
+      "paragraphs": [
+        "毛孩子小屋里的第 8 位小居民，名字与照片待补。"
+      ],
+      "timeline": [{ "date": "待补", "text": "补充名字与实拍照片" }]
+    },
+    {
+      "id": "pet_dog_1",
+      "title": "小狗 1 号（名字待补）",
+      "category": "狗狗卡片 · 1 / 2",
+      "summary": "笑眯眯的暖金毛发小狗，永远精力满满。点它一下，它会摇着尾巴跑过来蹭你。",
+      "imagePlaceholder": "小狗 1 号实拍照片 · 待补",
+      "paragraphs": [
+        "毛孩子小屋里的第 1 位狗狗伙伴，名字与陪伴照片待补。",
+        "只要你走近并点一下它，它就会开心地一路小跑过来围着你转圈蹭蹭。"
+      ],
+      "timeline": [{ "date": "待补", "text": "补充名字、品种与实拍照片" }]
+    },
+    {
+      "id": "pet_dog_2",
+      "title": "小狗 2 号（名字待补）",
+      "category": "狗狗卡片 · 2 / 2",
+      "summary": "温柔大耳朵奶油金毛小狗，像一团会呼吸的小太阳。点它一下，它会跑过来蹭你。",
+      "imagePlaceholder": "小狗 2 号实拍照片 · 待补",
+      "paragraphs": [
+        "毛孩子小屋里的第 2 位狗狗伙伴，名字与陪伴照片待补。",
+        "和小屋里八只小猫一起，把这颗星球变成最治愈的角落。"
+      ],
+      "timeline": [{ "date": "待补", "text": "补充名字、品种与实拍照片" }]
+    }
+  ],
+  "signposts": [
+    { "id": "pets_to_travel", "label": "路牌 · 前往旅行", "targetPlanetId": "travel" },
+    { "id": "pets_to_zixing", "label": "路牌 · 返回子星", "targetPlanetId": "zixing" }
+  ]
+}

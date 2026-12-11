@@ -1,0 +1,229 @@
+{
+  "id": "garage",
+  "folderName": "Garage",
+  "displayName": "车库",
+  "tagline": "时光车库：骑过的车、赛道装备，以及出发时的引擎声。",
+  "sceneName": "Planet_garage",
+  "bundleName": "planet_garage.bundle",
+  "radius": 65.0,
+  "outfitId": "leather_jacket",
+  "bgmMood": "garage",
+  "status": "ready",
+  "attribution": "Hero Scout base mesh adapted from Alpha One's 1990 Fatboy inspired Cruiser (CC BY 4.0).",
+  "attributions": [
+    {
+      "asset": "Assets/Planets/Garage/Art/HeroScout/indian_scout.fbx",
+      "work": "1990 Fatboy inspired Cruiser Motorcycle",
+      "author": "Alpha One (@alpha_0816)",
+      "sourceUrl": "https://sketchfab.com/3d-models/1990-fatboy-inspired-cruiser-motorcycle-a38557914e324e418a407071eaedf6ec",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "改编为「印第安侦察兵」主角摩托（重塑车架、前叉、油箱、贴花、清漆与玩偶摆件）。"
+    }
+  ],
+  "items": [
+    {
+      "id": "garage_scout",
+      "title": "印第安侦察兵 · 默认座驾",
+      "category": "巡航机车 · 收藏主角",
+      "summary": "酒红油箱、镀铬双排气、白边胎、高透风挡，后座靠背坐着一只小猴子，车把上是一只卡皮巴拉。",
+      "imagePlaceholder": "印第安侦察兵实拍特写 · 待补",
+      "paragraphs": [
+        "穿越星空的默认座驾。酒红色油箱配大头饰印花，低趴修长的巡航姿态，挂上两侧黑色硬壳边包就能出发。",
+        "点击车身或旁边的点火柱（靠近按 E），可以拧动钥匙听一声 V-Twin 点火轰鸣；故事文字与实拍照片待补。"
+      ],
+      "timeline": [
+        {
+          "date": "外观",
+          "text": "酒红漆面 · 白边胎 · 右侧双镀铬排气 · 高透风挡"
+        },
+        {
+          "date": "同行",
+          "text": "后座棕色毛绒小猴子 · 车把卡皮巴拉"
+        },
+        {
+          "date": "待补",
+          "text": "实拍照片与骑行日记待补"
+        }
+      ]
+    },
+    {
+      "id": "garage_cruiser_early",
+      "title": "时光车路 · 黑色复古巡航",
+      "category": "巡航记忆 · 时光车库",
+      "summary": "沿时光车路排开的第一段骑行记忆，黑色车身与镀铬双排气的经典轮廓。",
+      "imagePlaceholder": "复古巡航实拍照片 · 待补",
+      "paragraphs": [
+        "每一辆曾经拥有的车，都沿着这颗大半径星球的弧形车道依次停放。",
+        "照片与这段时期的骑行经历待补。"
+      ],
+      "timeline": [
+        {
+          "date": "状态",
+          "text": "曾经拥有 · 照片与故事待补"
+        }
+      ]
+    },
+    {
+      "id": "garage_supercub",
+      "title": "黄色小弯梁",
+      "category": "日常骑行 · 时光车库",
+      "summary": "轻快明亮的黄色小弯梁，车头挂着编织菜篮，穿街过巷最自在。",
+      "imagePlaceholder": "黄色弯梁实拍照片 · 待补",
+      "paragraphs": [
+        "不是只有大排量才快乐，这辆轻巧的小车装下了很多日常的微风与晚霞。",
+        "实拍照片与具体故事待补。"
+      ],
+      "timeline": [
+        {
+          "date": "状态",
+          "text": "曾经拥有 · 照片与故事待补"
+        }
+      ]
+    },
+    {
+      "id": "garage_track",
+      "title": "赛道车与专业装备区",
+      "category": "赛道 · 装备",
+      "summary": "仿赛、连体赛车服与压弯时的全神贯注。走进这片区域会自动换上赛车连体服。",
+      "imagePlaceholder": "赛道实拍与装备陈列 · 待补",
+      "paragraphs": [
+        "巡航是看风景，赛道是把注意力全部收回到刹车点、倾角与走线。",
+        "赛道照片、圈速记录与装备故事待补。"
+      ],
+      "timeline": [
+        {
+          "date": "换装",
+          "text": "靠近赛道区自动切换「赛车连体服」"
+        },
+        {
+          "date": "待补",
+          "text": "赛道实拍照片与时间线待补"
+        }
+      ]
+    },
+    {
+      "id": "garage_f0",
+      "title": "那台开爆缸的比亚迪 F0",
+      "category": "四轮记忆 · 小互动",
+      "summary": "引擎盖冒出一小缕白烟，记录年轻时最难忘的一次抛锚。点击车身看它再次冒烟。",
+      "imagePlaceholder": "小车纪念照片 · 待补",
+      "paragraphs": [
+        "车库里不只放着拉风的车，也留着这台曾经陪伴折腾、最后把发动机开爆缸的黄色小车。",
+        "完整故事与照片待补。"
+      ],
+      "timeline": [
+        {
+          "date": "小互动",
+          "text": "点击车身触发引擎盖白烟喷发"
+        },
+        {
+          "date": "待补",
+          "text": "爆缸当天详细经历与照片待补"
+        }
+      ]
+    },
+    {
+      "id": "garage_suv",
+      "title": "时光车路 · 四轮与远行",
+      "category": "四轮记忆 · 时光车库",
+      "summary": "从代步小车、新能源车到方正硬朗的 SUV，记录四轮陪伴过的路程。",
+      "imagePlaceholder": "四轮车辆实拍照片 · 待补",
+      "paragraphs": [
+        "沿着车道走到末端，两轮与四轮的时光连成一整条弧线。",
+        "车辆实拍与品牌细节照片到达后再补充对应标识位。"
+      ],
+      "timeline": [
+        {
+          "date": "待补",
+          "text": "各台四轮实拍照片与年份记录待补"
+        }
+      ]
+    },
+    {
+      "id": "garage_bicycle",
+      "title": "黑金公路自行车",
+      "category": "两轮骑行 · 装备区",
+      "summary": "没有引擎的两轮自由，停在车库大厅门前，随时可以轻装出发。",
+      "imagePlaceholder": "公路车实拍照片 · 待补",
+      "paragraphs": [
+        "靠双腿踩出风声的感觉，和拧油门同样让人着迷。",
+        "骑行路线与实拍照片待补。"
+      ],
+      "timeline": [
+        {
+          "date": "待补",
+          "text": "骑行记录与照片待补"
+        }
+      ]
+    }
+  ],
+  "signposts": [
+    {
+      "id": "garage_to_travel",
+      "label": "路牌 · 骑行去旅行",
+      "targetPlanetId": "travel"
+    },
+    {
+      "id": "garage_to_ai_lab",
+      "label": "路牌 · 前往 AI 实验室",
+      "targetPlanetId": "ai_lab"
+    },
+    {
+      "id": "garage_to_zixing",
+      "label": "路牌 · 返回子星",
+      "targetPlanetId": "zixing"
+    }
+  ],
+  "interiors": [
+    {
+      "id": "garage_hall",
+      "parentPlanetId": "garage",
+      "name": "时光车库 · 收藏展厅",
+      "tagline": "门外是一间小车房，推开门却是装下机车、装备与路亚竿的大展厅。",
+      "bundleName": "interior_garage_hall.bundle",
+      "sceneName": "Interior_garage_hall",
+      "outfitId": "racing_suit",
+      "items": [
+        {
+          "id": "hall_helmet_wall",
+          "title": "骑行装备与路亚竿陈列墙",
+          "category": "室内陈列 · 装备",
+          "summary": "巡航皮衣、赛道装备、手套与路亚竿整齐排开。",
+          "imagePlaceholder": "装备墙与路亚竿照片 · 待补",
+          "paragraphs": [
+            "车库大厅里收着骑行装备、赛道护具，还有一整套陪着去水边放空的路亚竿。",
+            "实拍照片与装备故事待补。"
+          ],
+          "timeline": [
+            {
+              "date": "换装",
+              "text": "进入室内展厅自动切换「赛车连体服」"
+            },
+            {
+              "date": "待补",
+              "text": "装备墙实拍与路亚故事待补"
+            }
+          ]
+        },
+        {
+          "id": "hall_workbench",
+          "title": "改装与贴花工具台",
+          "category": "室内陈列 · 细节",
+          "summary": "边包贴纸、风挡贴花与保养记录本。",
+          "imagePlaceholder": "工具台与贴花特写 · 待补",
+          "paragraphs": [
+            "印第安侦察兵的边包贴纸、风挡卡通贴花与日常保养工具都放在这里。",
+            "各台车的保养时间线与骑行照片待补。"
+          ],
+          "timeline": [
+            {
+              "date": "待补",
+              "text": "实拍照片与里程记录待补"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "badminton",
+  "folderName": "Badminton",
+  "displayName": "羽毛球",
+  "tagline": "阳光木亭球场、挥拍击球，与通往球馆和鹰眼系统的路牌。",
+  "sceneName": "Planet_badminton",
+  "bundleName": "planet_badminton.bundle",
+  "radius": 40.0,
+  "outfitId": "cyan_jacket",
+  "bgmMood": "warm",
+  "status": "ready",
+  "items": [
+    {
+      "id": "badminton_hawkeye_review",
+      "title": "鹰眼复盘画面（占位）",
+      "category": "互动 · 轨迹与热区",
+      "summary": "挥拍击球后弹出的复盘视图：落点轨迹、热区统计与动作回看（演示数据待补）。",
+      "imagePlaceholder": "羽毛球鹰眼系统复盘界面截图 · 待补",
+      "paragraphs": [
+        "刚才那一记扣杀已经落点记录完成！正式版将在这里接入真实羽毛球鹰眼复盘系统的落点热区与飞行轨迹截图。",
+        "这颗星球是连接「生活·运动」「创业街区（羽毛球馆）」「AI 实验室（鹰眼复盘系统）」三条线的起点。"
+      ],
+      "timeline": [
+        { "date": "互动", "text": "挥拍击球 -> 羽毛球飞跃球网 -> 弹出复盘视图" },
+        { "date": "串联", "text": "场边路牌直通创业街区与 AI 实验室" },
+        { "date": "待补", "text": "真实鹰眼轨迹热区图与比赛复盘视频" }
+      ]
+    },
+    {
+      "id": "badminton_court_story",
+      "title": "阳光球场与场边照片",
+      "category": "运动 · 羽毛球",
+      "summary": "从热爱打球，到真正经营 2500㎡ 羽毛球馆，再到用 AI 做复盘系统。",
+      "imagePlaceholder": "羽毛球场与挥拍实拍照片 · 待补",
+      "paragraphs": [
+        "羽毛球不只是周末出汗的爱好，它把运动、实体场馆经营与计算机视觉项目自然串成了一条完整的经历。",
+        "球场边的相框已预留好位置，待照片筛选完成后补齐实拍瞬间。"
+      ],
+      "timeline": [
+        { "date": "球馆", "text": "延伸至创业街区的 2500㎡ 羽毛球馆（在营）" },
+        { "date": "技术", "text": "延伸至 AI 实验室的独立鹰眼复盘系统" },
+        { "date": "待补", "text": "球场实拍照片与场边高光瞬间" }
+      ]
+    },
+    {
+      "id": "badminton_courtside_bench",
+      "title": "场边休息长椅与球包",
+      "category": "球场角落 · 装备",
+      "summary": "打完一局坐下喘口气，看看下一拍还能怎么打得更稳。",
+      "imagePlaceholder": "羽毛球拍与装备特写 · 待补",
+      "paragraphs": [
+        "露天阳光木亭旁的长椅与球包，保留轻松明亮的周末打球氛围。",
+        "球拍与装备实拍照片待后续补齐。"
+      ],
+      "timeline": [
+        { "date": "待补", "text": "常用球拍与球包照片" }
+      ]
+    }
+  ],
+  "signposts": [
+    { "id": "badminton_to_founder_street", "label": "路牌 · 创业街区（羽毛球馆）", "targetPlanetId": "founder_street" },
+    { "id": "badminton_to_ai_lab", "label": "路牌 · AI 实验室（鹰眼系统）", "targetPlanetId": "ai_lab" },
+    { "id": "badminton_to_dojo", "label": "路牌 · 前往道场", "targetPlanetId": "dojo" }
+  ]
+}

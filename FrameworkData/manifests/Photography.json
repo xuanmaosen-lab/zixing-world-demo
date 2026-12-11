@@ -1,0 +1,111 @@
+{
+  "id": "photography",
+  "folderName": "Photography",
+  "displayName": "摄影",
+  "tagline": "PS → PR → AE → 人像影棚 → 器材柜 → 航拍：一条全部亮着的创作之路。",
+  "sceneName": "Planet_photography",
+  "bundleName": "planet_photography.bundle",
+  "radius": 45.0,
+  "outfitId": "cyan_jacket",
+  "bgmMood": "warm",
+  "status": "ready",
+  "items": [
+    {
+      "id": "photo_station_ps",
+      "title": "第一站 · 修图台（PS）",
+      "category": "创作之路 01 · Photoshop",
+      "summary": "从自学 Photoshop 做名片与海报起步，走进视觉表达的世界。",
+      "imagePlaceholder": "PS 平面设计与调色代表作 · 待补",
+      "paragraphs": [
+        "整条创作之路从修图台开始：最早自学 Photoshop 做名片和海报，慢慢摸索色彩、光影与构图。",
+        "虽然按第一次接触的顺序排在起点，但后来这些本事都是并行一起用的。作品实拍待补。"
+      ],
+      "timeline": [
+        { "date": "起点", "text": "自学 Photoshop，从名片、海报与调色起步" },
+        { "date": "待补", "text": "平面设计与精修前后对比作品" }
+      ]
+    },
+    {
+      "id": "photo_station_pr",
+      "title": "第二站 · 剪辑台（PR）",
+      "category": "创作之路 02 · Premiere",
+      "summary": "把画面串成节奏与故事，也曾通过剪辑教学积累早期关注。",
+      "imagePlaceholder": "视频剪辑时间线与作品截图 · 待补",
+      "paragraphs": [
+        "在剪辑台上把零散镜头变成有呼吸感的影像；早期也曾分享视频剪辑教学，把经验拆解给更多人看。",
+        "代表视频作品截图与链接待后续补齐。"
+      ],
+      "timeline": [
+        { "date": "方向", "text": "视频剪辑与早期剪辑教学内容" },
+        { "date": "待补", "text": "代表视频作品精选" }
+      ]
+    },
+    {
+      "id": "photo_station_ae",
+      "title": "第三站 · 特效台（AE）",
+      "category": "创作之路 03 · After Effects",
+      "summary": "动效包装与合成，让想法突破实拍的边界。",
+      "imagePlaceholder": "AE 动效与合成作品截图 · 待补",
+      "paragraphs": [
+        "从平面到动态包装与合成，补齐视觉表达的另一块拼图。",
+        "动效作品片段待后续筛选补齐。"
+      ],
+      "timeline": [
+        { "date": "方向", "text": "动效包装与画面合成" },
+        { "date": "待补", "text": "代表特效片段" }
+      ]
+    },
+    {
+      "id": "photo_station_studio",
+      "title": "第四站 · 人像影棚与第一次接单",
+      "category": "创作之路 04 · 起点故事",
+      "summary": "前一天脚受伤肿得很严重，第二天还是缠着绷带去了——「第一次嘛，我不能放人家鸽子」。",
+      "imagePlaceholder": "人像影棚与第一次接单纪念照 · 待补",
+      "paragraphs": [
+        "大学时第一次接摄影助理的活，前一天脚受伤肿得挺严重，第二天还是缠着绷带按时到了拍摄现场——「第一次嘛，我不能放人家鸽子」。",
+        "后来给院系老师搭网课和直播场景、接商业与人像拍摄，答应的事一定做到。代表人像作品待补。"
+      ],
+      "timeline": [
+        { "date": "约定", "text": "第一次接摄影单：脚伤缠绷带按时赴约" },
+        { "date": "大学期间", "text": "人像拍摄、活动记录与网课/直播场景搭建" },
+        { "date": "待补", "text": "人像精选作品与现场纪念照" }
+      ]
+    },
+    {
+      "id": "photo_station_cabinet",
+      "title": "第五站 · 摄影器材柜与取景台",
+      "category": "创作之路 05 · 器材与作品",
+      "summary": "陈列陪伴过的相机家族：索尼、富士、佳能、拍立得、Insta360 X3、GoPro 与老式数码相机。",
+      "imagePlaceholder": "各台相机实拍与对应经典作品 · 待补",
+      "paragraphs": [
+        "暖木器材柜里摆着陪伴过不同阶段的影像设备（各机身品牌标识位已预留，待实拍照片到齐后按实物贴花补准）。",
+        "点击柜前的三脚架相机可以举起取景、触发快门闪光；走到终点回望整条路，六个角落始终同时亮着。"
+      ],
+      "timeline": [
+        { "date": "器材陈列", "text": "索尼 / 富士 / 佳能 / 拍立得 / Insta360 X3 / GoPro / 老式数码相机" },
+        { "date": "标识位", "text": "真实品牌 logo 贴花位已留空，待实拍照片到齐后补准" },
+        { "date": "待补", "text": "可确认机型的经典作品与实拍图" }
+      ]
+    },
+    {
+      "id": "photo_station_drone",
+      "title": "第六站 · 航拍起飞点（无人机）",
+      "category": "创作之路 06 · 航拍",
+      "summary": "点击无人机放飞升空，从空中俯瞰整条亮着的创作之路。",
+      "imagePlaceholder": "大疆无人机航拍代表作 · 待补",
+      "paragraphs": [
+        "创作之路的终点是一块温暖发光的航拍起飞坪。点击无人机，四枚螺旋桨启动，升空盘旋俯瞰脚下六座灯火通明的站点。",
+        "大疆无人机品牌标识位与精选航拍作品待实拍照片到齐后补齐。"
+      ],
+      "timeline": [
+        { "date": "器材", "text": "大疆无人机（机身标识位待实拍补准）" },
+        { "date": "互动", "text": "点击无人机升空盘旋，俯瞰整条创作之路" },
+        { "date": "待补", "text": "航拍风光与城市视角代表作" }
+      ]
+    }
+  ],
+  "signposts": [
+    { "id": "photography_to_travel", "label": "路牌 · 前往旅行", "targetPlanetId": "travel" },
+    { "id": "photography_to_zixing", "label": "路牌 · 返回子星", "targetPlanetId": "zixing" }
+  ]
+}

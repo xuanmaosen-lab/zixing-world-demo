@@ -1,0 +1,2227 @@
+{
+    "schemaVersion": 1,
+    "worldTitle": "子星的世界",
+    "worldSubtitle": "把经历变成可以走进去的地方",
+    "openingGreeting": "嗨，我是子星",
+    "openingButton": "开始",
+    "totalLitGoal": 13,
+    "constellations": [
+        {
+            "id": "career",
+            "name": "事业星座",
+            "colorHex": "#F7CA82",
+            "center": {
+                "x": -4.800000190734863,
+                "y": 4.25,
+                "z": 0.10000000149011612
+            },
+            "edges": [
+                {
+                    "from": "ai_lab",
+                    "to": "founder_street"
+                },
+                {
+                    "from": "founder_street",
+                    "to": "cocreation"
+                },
+                {
+                    "from": "ai_lab",
+                    "to": "thoughts"
+                }
+            ]
+        },
+        {
+            "id": "life",
+            "name": "生活星座",
+            "colorHex": "#B2DA98",
+            "center": {
+                "x": 5.0,
+                "y": 4.25,
+                "z": 0.0
+            },
+            "edges": [
+                {
+                    "from": "badminton",
+                    "to": "dojo"
+                },
+                {
+                    "from": "badminton",
+                    "to": "photography"
+                },
+                {
+                    "from": "photography",
+                    "to": "garage"
+                },
+                {
+                    "from": "garage",
+                    "to": "bartending"
+                },
+                {
+                    "from": "photography",
+                    "to": "travel"
+                },
+                {
+                    "from": "travel",
+                    "to": "pets"
+                }
+            ]
+        },
+        {
+            "id": "inner",
+            "name": "内心星座",
+            "colorHex": "#A8CEF6",
+            "center": {
+                "x": -4.800000190734863,
+                "y": -1.149999976158142,
+                "z": 0.10000000149011612
+            },
+            "edges": [
+                {
+                    "from": "study",
+                    "to": "mailbox"
+                },
+                {
+                    "from": "mailbox",
+                    "to": "growing"
+                }
+            ]
+        }
+    ],
+    "zixingEmblemEdges": [
+        {
+            "from": "ai_lab",
+            "to": "garage"
+        },
+        {
+            "from": "garage",
+            "to": "study"
+        },
+        {
+            "from": "study",
+            "to": "ai_lab"
+        },
+        {
+            "from": "founder_street",
+            "to": "travel"
+        },
+        {
+            "from": "badminton",
+            "to": "mailbox"
+        }
+    ],
+    "planets": [
+        {
+            "id": "zixing",
+            "name": "子星",
+            "constellation": "center",
+            "isCenter": true,
+            "isUnlitSpecial": false,
+            "ready": true,
+            "countsTowardProgress": false,
+            "tagline": "一切出发的地方，风吹草动的小星球。",
+            "outfitId": "cyan_jacket",
+            "bundleName": "",
+            "sceneName": "FrameworkBoot",
+            "planetRadius": 40.0,
+            "bgmMood": "opening",
+            "starPos": {
+                "x": 0.0,
+                "y": -0.30000001192092896,
+                "z": 0.0
+            },
+            "colorHex": "#F7D482",
+            "items": [
+                {
+                    "id": "zixing_cottage",
+                    "title": "观星小屋",
+                    "category": "地标 · 开场星球",
+                    "summary": "在这里抬头看三个星座，决定下一站去哪一颗星球。",
+                    "imagePlaceholder": "观星小屋绘本插画 · 待补",
+                    "paragraphs": [
+                        "开场星球「子星」是整个宇宙的中心。每次回到这里，都能重新出发。",
+                        "后续会在小屋门口放上最新近况与来访留言板。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "2026.12",
+                            "text": "个人星球技术框架搭建完成"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "接入实拍照片与手绘插画"
+                        }
+                    ]
+                },
+                {
+                    "id": "zixing_mailbox",
+                    "title": "星球邮筒",
+                    "category": "互动 · 联系",
+                    "summary": "留下一封信，或者在右上角直接查看简版简历。",
+                    "imagePlaceholder": "邮筒实景图 · 待补",
+                    "paragraphs": [
+                        "欢迎通过邮箱或公众号「子星的思绪」与我联系。",
+                        "正式版中，邮筒会直通内心星座的「信箱」星球。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "邮箱",
+                            "text": "xuanmaosen@gmail.com"
+                        },
+                        {
+                            "date": "公众号",
+                            "text": "子星的思绪"
+                        }
+                    ]
+                }
+            ],
+            "signposts": [
+                {
+                    "id": "sign_to_garage",
+                    "label": "前往 · 车库星球",
+                    "targetPlanetId": "garage"
+                },
+                {
+                    "id": "sign_to_ai_lab",
+                    "label": "前往 · AI 实验室",
+                    "targetPlanetId": "ai_lab"
+                }
+            ]
+        },
+        {
+            "id": "ai_lab",
+            "name": "AI 实验室",
+            "constellation": "career",
+            "isCenter": false,
+            "isUnlitSpecial": false,
+            "ready": true,
+            "countsTowardProgress": true,
+            "tagline": "从想法，到真正能用的 AI 产品与工作流。",
+            "outfitId": "cyan_jacket",
+            "bundleName": "planet_ai_lab.bundle",
+            "sceneName": "Planet_ai_lab",
+            "planetRadius": 40.0,
+            "bgmMood": "lab",
+            "starPos": {
+                "x": -7.199999809265137,
+                "y": 2.6500000953674316,
+                "z": 0.15000000596046448
+            },
+            "colorHex": "#F7CA82",
+            "items": [
+                {
+                    "id": "lab_skills",
+                    "title": "Skill 卡牌墙（11+2 张工作流卡）",
+                    "category": "核心小互动 · 工作流沉淀",
+                    "summary": "11 张「自媒体工作流」卡 + 1 张匿名「保险内容出图」卡 + 压轴「搭建个人世界」卡。可直接点击墙上任意卡牌抽出翻面！",
+                    "imagePlaceholder": "Skill 卡牌墙交互演示图 · 待补",
+                    "paragraphs": [
+                        "把反复使用的 AI 提示词、工具链与验证步骤沉淀成可复用的 Skill 模块：覆盖自媒体科普账号的选题日报、账号定位、表达口吻、开头设计、IP 视频、Vlog 叙事、讲解道具、使用情境、视频分析、获客视频、档案维护共 11 项完整工作流。",
+                        "另收录 1 张匿名化的保险内容工作台出图 Skill（已隐藏客户名称与 logo），以及即将解锁的压轴卡「搭建个人世界」。第一版暂不展示漫剧提示词卡。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "自媒体流 ×11",
+                            "text": "选题日报 / 账号定位 / 表达口吻 / 开头设计 / IP 视频 / Vlog / 讲解道具 / 使用情境 / 视频分析 / 获客视频 / 档案维护"
+                        },
+                        {
+                            "date": "内容制作 ×1",
+                            "text": "某保险内容工作台出图 Skill（匿名化，保留独立排字流程）"
+                        },
+                        {
+                            "date": "压轴待解锁",
+                            "text": "「搭建个人世界」Skill —— 沉淀本个人星球完整构建流程"
+                        }
+                    ]
+                },
+                {
+                    "id": "lab_hawkeye",
+                    "title": "羽毛球鹰眼复盘系统",
+                    "category": "独立项目 · 计算机视觉",
+                    "summary": "用单机位视频，把一堂羽毛球训练课变成可回看的姿态、轨迹与热区复盘报告。",
+                    "imagePlaceholder": "鹰眼轨迹与热区实拍截图 · 待补",
+                    "paragraphs": [
+                        "独立开发的 Side Project：针对业余羽毛球训练难以量化复盘的问题，完成姿态识别、球场坐标映射、移动轨迹、落点热区与训练建议报告。",
+                        "在规范拍摄条件下，60 分钟训练课复盘报告生成 ≤5 分钟，轨迹偏差 <15cm，关键点 PCK 约 90%（面向训练复盘，不作为专业赛事判罚工具）。这段经历串联起羽毛球星、创业街区球馆与 AI 实验室。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "2026.06–07",
+                            "text": "独立完成视觉识别、球场映射与复盘看板原型"
+                        },
+                        {
+                            "date": "在线体验",
+                            "text": "https://good-badminton-training.onrender.com（演示视频待补）"
+                        }
+                    ]
+                },
+                {
+                    "id": "lab_caretalk",
+                    "title": "CareTalk · 健康记录陪伴",
+                    "category": "独立项目 · 全栈开发",
+                    "summary": "把日常对话中的健康信息，自动提取整理成可确认的记录卡片并同步看板。",
+                    "imagePlaceholder": "CareTalk 界面截图 · 待补",
+                    "paragraphs": [
+                        "独立全栈开发的 AI 角色陪伴与健康记录应用：通过自然对话提取结构化健康信息，生成一目了然的确认卡片，单次记录时间从约 40 秒缩短到 10 秒以内。",
+                        "概念到上线约 1 个月；种子用户 7 日健康记录留存 60%+，结构化提取准确率 85%+（指标来自简历，样本与统计周期待补）。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "2026.06–07",
+                            "text": "独立全栈设计并上线对话陪伴与健康记录看板"
+                        },
+                        {
+                            "date": "在线体验",
+                            "text": "https://trovetalk.cn/（需邀请码，界面实拍待补）"
+                        }
+                    ]
+                },
+                {
+                    "id": "lab_localcut",
+                    "title": "本地口播自动剪辑",
+                    "category": "独立项目 · 音视频工作流",
+                    "summary": "把导入、本地转录、模型剪辑建议、人工审核和导出 MP4/SRT 串成一条本地流程。",
+                    "imagePlaceholder": "剪辑前后对比视频演示 · 待补",
+                    "paragraphs": [
+                        "面向中文口播创作者的本地自动剪辑原型：自动识别静音停顿、口癖和重复段落并给出初剪建议，同时保留人工审核与一键恢复删除片段的能力。",
+                        "在 AI 实验室展台上点击「口播自动剪辑」屏幕，可直接切换体验剪辑前（18:42）与剪辑后（06:15）的对比画面。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "核心能力",
+                            "text": "本地转录 → 模型剪辑建议 → 人工审核 → 导出 MP4 与 SRT"
+                        },
+                        {
+                            "date": "演示素材",
+                            "text": "完整前后对比实录视频 · 待补"
+                        }
+                    ]
+                },
+                {
+                    "id": "lab_enterprise",
+                    "title": "场馆通用 AI 中台 & 传统企业智能体",
+                    "category": "公司项目 · 某 AI 公司 · FDE 交付",
+                    "summary": "面向线下场馆与传统企业的统一知识底座、RAG 检索、多智能体与私有化交付。",
+                    "imagePlaceholder": "架构与指标说明（公司项目仅文字展示）",
+                    "paragraphs": [
+                        "【场馆通用型 AI 中台】在某 AI 公司构建「统一知识底座 + RAG 检索 + 场景 Agent」三级架构，引入 120+ golden case 评测与知识飞轮：检索准确率 73% → 91%，自动回复准确率 95%+，知识更新周期 3 天 → 4 小时。",
+                        "【传统企业智能体】覆盖智能问答、报告生成、合同审核、设备检修助手与智能问数，采用离线/在线双链路、混合检索与切片级权限过滤：检索准确率 >90%，首响 <2 秒，合同审核单份 <12 分钟。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "2024.08–2026.03",
+                            "text": "场馆通用型 AI 中台 · 自助解决率 78%，响应 5 分钟 → 6 秒"
+                        },
+                        {
+                            "date": "2025.04–2026.01",
+                            "text": "传统企业智能体 · 合同审核日均 120+ 份，准召率 >85%"
+                        }
+                    ]
+                },
+                {
+                    "id": "lab_marketing",
+                    "title": "AI Marketing · 多模态营销工作台",
+                    "category": "公司项目 · 某 AI 公司 · 产品负责",
+                    "summary": "面向创作者和商家的多模态 AI 营销工作流，串联生文、生图、海报与图生视频。",
+                    "imagePlaceholder": "AI Marketing V1.0 / V2.0 工作台截图 · 待补",
+                    "paragraphs": [
+                        "在某 AI 公司负责产品规划、ComfyUI 工作流封装、多 Agent 协作（选题 → 文案 → 生图排版 → 审核）以及评测与归因闭环。",
+                        "累计服务 9000+ 用户，单篇图文制作耗时从 60 分钟压缩至 2 分钟，生成结果可用率由 60% 提升至 92%（统计周期待补）。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "V1.0 在线",
+                            "text": "https://ai-marketing-agent-nsd5.onrender.com（需校验登录）"
+                        },
+                        {
+                            "date": "V2.0 在线",
+                            "text": "https://aimarketing-4fi2.onrender.com（公开页面，实拍截图待补）"
+                        }
+                    ]
+                }
+            ],
+            "signposts": [
+                {
+                    "id": "lab_to_badminton",
+                    "label": "路牌 · 前往羽毛球（鹰眼联动）",
+                    "targetPlanetId": "badminton"
+                },
+                {
+                    "id": "lab_to_founder",
+                    "label": "路牌 · 前往创业街区",
+                    "targetPlanetId": "founder_street"
+                }
+            ]
+        },
+        {
+            "id": "founder_street",
+            "name": "创业街区",
+            "constellation": "career",
+            "isCenter": false,
+            "isUnlitSpecial": false,
+            "ready": true,
+            "countsTowardProgress": true,
+            "tagline": "从大二开始的一条弧形街，九间店面记录九段不同的尝试。",
+            "outfitId": "cyan_jacket",
+            "bundleName": "planet_founder_street.bundle",
+            "sceneName": "Planet_founder_street",
+            "planetRadius": 55.0,
+            "bgmMood": "warm",
+            "starPos": {
+                "x": -4.5,
+                "y": 2.1500000953674316,
+                "z": -0.10000000149011612
+            },
+            "colorHex": "#F4BC78",
+            "items": [
+                {
+                    "id": "street_01_photo",
+                    "title": "社恐摄影工作室",
+                    "category": "创业第 1 站 · 已结业",
+                    "summary": "创业街区的起点，挂着旧招牌、卷帘门半拉。",
+                    "imagePlaceholder": "社恐摄影工作室记忆照片 · 待补",
+                    "paragraphs": [
+                        "从大二开始的第一间小店。卷帘门半拉着，留住最初带着相机出发的勇气。",
+                        "具体经历与老照片待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "状态",
+                            "text": "已结业 · 挂旧招牌、半拉卷帘门"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "创业故事与实拍照片待补"
+                        }
+                    ]
+                },
+                {
+                    "id": "street_02_media",
+                    "title": "自媒体工作室",
+                    "category": "创业第 2 站 · 已结业",
+                    "summary": "一段关于内容创作与表达的早期尝试（旧店名待找）。",
+                    "imagePlaceholder": "自媒体工作室记忆照片 · 待补",
+                    "paragraphs": [
+                        "招牌上暂时留白，等翻出当年的记录再补回原名。",
+                        "这段经历的故事与照片待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "状态",
+                            "text": "已结业 · 原店名待补"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "内容作品与故事待补"
+                        }
+                    ]
+                },
+                {
+                    "id": "street_03_kungfu",
+                    "title": "功夫小子",
+                    "category": "创业第 3 站 · 武馆 · 已结业",
+                    "summary": "把从小习武的热爱做成一间武馆。",
+                    "imagePlaceholder": "功夫小子武馆照片 · 待补",
+                    "paragraphs": [
+                        "木质旧招牌挂在门楣上，半拉的卷帘门后是曾经充满汗水与呐喊的训练场。",
+                        "这段武馆故事与照片待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "状态",
+                            "text": "已结业 · 武馆"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "故事与照片待补"
+                        }
+                    ]
+                },
+                {
+                    "id": "street_04_camp",
+                    "title": "露营地",
+                    "category": "创业第 4 站 · 户外 · 已结业",
+                    "summary": "天幕、串灯与草坪，把户外生活搬进现实的一次尝试。",
+                    "imagePlaceholder": "露营地实拍照片 · 待补",
+                    "paragraphs": [
+                        "关于星空、篝火与周末微风的一段户外创业经历。",
+                        "照片与故事待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "状态",
+                            "text": "已结业 · 户外露营地"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "照片与故事待补"
+                        }
+                    ]
+                },
+                {
+                    "id": "street_05_bar",
+                    "title": "酒吧",
+                    "category": "创业第 5 站 · 已结业",
+                    "summary": "暖暗灯光与碰杯声，也是调酒爱好的起点之一。",
+                    "imagePlaceholder": "酒吧记忆照片 · 待补",
+                    "paragraphs": [
+                        "卷帘门半拉，留下一盏微暖的记忆壁灯。点击店面可以让橱窗暖灯再次亮起。",
+                        "故事与照片待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "状态",
+                            "text": "已结业 · 酒吧"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "故事与照片待补"
+                        }
+                    ]
+                },
+                {
+                    "id": "street_06_accounting",
+                    "title": "会计公司",
+                    "category": "创业第 6 站 · 在营",
+                    "summary": "亮灯开门的在营店面，稳扎稳打的长期业务。",
+                    "imagePlaceholder": "会计公司场景图 · 待补",
+                    "paragraphs": [
+                        "街区里第一间持续亮着暖灯的店面，稳健运转至今（第一版仅展示业务类型）。",
+                        "简介与图文待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "状态",
+                            "text": "✦ 在营 · 亮灯开门"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "更多介绍待补"
+                        }
+                    ]
+                },
+                {
+                    "id": "street_07_badminton",
+                    "title": "羽毛球馆",
+                    "category": "创业第 7 站 · 在营",
+                    "summary": "亮灯开门的 2500㎡ 羽毛球馆，也催生了后来的鹰眼复盘系统。",
+                    "imagePlaceholder": "羽毛球馆实景照片 · 待补",
+                    "paragraphs": [
+                        "这间持续亮灯的球馆，串联起羽毛球星球与 AI 实验室里的鹰眼复盘系统（第一版仅展示类型）。",
+                        "球馆实拍与故事待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "状态",
+                            "text": "✦ 在营 · 亮灯开门"
+                        },
+                        {
+                            "date": "联动",
+                            "text": "连接「羽毛球」与「AI 实验室 · 鹰眼复盘系统」"
+                        }
+                    ]
+                },
+                {
+                    "id": "street_08_mcn",
+                    "title": "三少传媒",
+                    "category": "创业第 8 站 · MCN · 已结业",
+                    "summary": "一段深耕内容生态与团队协作的 MCN 探索。",
+                    "imagePlaceholder": "三少传媒记忆照片 · 待补",
+                    "paragraphs": [
+                        "旧招牌安静地挂在街尾前一站，这段经历沉淀成了后来做自媒体 AI 工作流的底层认知。",
+                        "故事与照片待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "状态",
+                            "text": "已结业 · MCN"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "故事与照片待补"
+                        }
+                    ]
+                },
+                {
+                    "id": "street_09_tech",
+                    "title": "网络科技公司",
+                    "category": "创业第 9 站 · 在营 · 街尾",
+                    "summary": "街尾亮灯开门的在营站点，门外路牌直通 AI 实验室。",
+                    "imagePlaceholder": "网络科技公司场景图 · 待补",
+                    "paragraphs": [
+                        "九段创业走到了街尾，暖光照亮了通往技术与 AI 产品的新方向（第一版仅展示类型）。",
+                        "沿着门外路牌，可以直接骑车穿越前往「AI 实验室」。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "状态",
+                            "text": "✦ 在营 · 亮灯开门"
+                        },
+                        {
+                            "date": "下一站",
+                            "text": "街尾路牌直通「AI 实验室」"
+                        }
+                    ]
+                }
+            ],
+            "signposts": [
+                {
+                    "id": "street_to_ai_lab",
+                    "label": "街尾路牌 · 前往 AI 实验室",
+                    "targetPlanetId": "ai_lab"
+                },
+                {
+                    "id": "street_to_badminton",
+                    "label": "路牌 · 前往羽毛球星球",
+                    "targetPlanetId": "badminton"
+                },
+                {
+                    "id": "street_to_zixing",
+                    "label": "路牌 · 返回子星",
+                    "targetPlanetId": "zixing"
+                }
+            ]
+        },
+        {
+            "id": "cocreation",
+            "name": "共创教室",
+            "constellation": "career",
+            "isCenter": false,
+            "isUnlitSpecial": false,
+            "ready": true,
+            "countsTowardProgress": true,
+            "tagline": "与 Monica 共创的 AI 课程，正在筹备中。",
+            "outfitId": "cyan_jacket",
+            "bundleName": "planet_cocreation.bundle",
+            "sceneName": "Planet_cocreation",
+            "planetRadius": 40.0,
+            "bgmMood": "warm",
+            "starPos": {
+                "x": -1.7999999523162842,
+                "y": 3.049999952316284,
+                "z": 0.15000000596046448
+            },
+            "colorHex": "#F9D692",
+            "items": [
+                {
+                    "id": "cocreate_course",
+                    "title": "AI 实践课程 · 筹备中",
+                    "category": "共创项目 · 事业星座",
+                    "summary": "把学会的，变成别人能用的——与 Monica 合作打磨面向真实工作场景的 AI 线上课程。",
+                    "imagePlaceholder": "课程大纲与共创现场照片 · 待补",
+                    "paragraphs": [
+                        "正在与合作者 Monica（拥有新东方及成都头部美业公司运营管理背景，化名）共同打造 AI 实践线上课程。",
+                        "我们希望剥掉晦涩的术语，把一线真实工作里跑通的 AI 思考方式、提示词与 Skill 工作流，整理成普通人听得懂、用得上的内容。当前处于筹备打磨阶段，暂无已上线课程或购买入口。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "合作者",
+                            "text": "Monica（化名）× 子星"
+                        },
+                        {
+                            "date": "当前状态",
+                            "text": "课程大纲与实战案例筹备中（无购买入口）"
+                        },
+                        {
+                            "date": "后续计划",
+                            "text": "补齐课程章节试看与共创阶段记录（待补）"
+                        }
+                    ]
+                },
+                {
+                    "id": "cocreate_table",
+                    "title": "共创长桌与课程手账",
+                    "category": "空间角落 · 筹备笔记",
+                    "summary": "一张温暖的木质共创桌，放着正在反复迭代的课程大纲草图与便签。",
+                    "imagePlaceholder": "课程手账与大纲草图实拍 · 待补",
+                    "paragraphs": [
+                        "每一节课程都先从真实工作里遇到的具体问题出发：怎么提问、怎么搭工作流、怎么验证结果，而不是只讲工具按钮。",
+                        "点击教室后墙的「共创灵感板」，还可以亲手贴上新的彩色便签，一起见证这门课慢慢长出来。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "模块 01",
+                            "text": "建立清晰的 AI 使用直觉（大纲打磨中）"
+                        },
+                        {
+                            "date": "模块 02",
+                            "text": "从单次对话到可复用 Skill 工作流（大纲打磨中）"
+                        },
+                        {
+                            "date": "模块 03",
+                            "text": "围绕真实业务完成一次完整交付（大纲打磨中）"
+                        }
+                    ]
+                },
+                {
+                    "id": "cocreate_shelf",
+                    "title": "教室资料柜 · 筹备档案",
+                    "category": "空间角落 · 资料整理",
+                    "summary": "收录课程筹备期间沉淀的案例卡片、练习模板与参考书单。",
+                    "imagePlaceholder": "教案与资料整理实拍 · 待补",
+                    "paragraphs": [
+                        "这里是课程的幕后资料角：每一本彩色的文件夹，都对应一个正在内测与打磨的实战小场景。",
+                        "等第一期课程正式定稿，这里会陆续放入公开的课前预习清单与实践案例。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "状态",
+                            "text": "筹备中 · 资料与实拍图待补"
+                        }
+                    ]
+                }
+            ],
+            "signposts": [
+                {
+                    "id": "cocreation_to_ailab",
+                    "label": "路牌 · 前往 AI 实验室",
+                    "targetPlanetId": "ai_lab"
+                },
+                {
+                    "id": "cocreation_to_thoughts",
+                    "label": "路牌 · 前往子星的思绪",
+                    "targetPlanetId": "thoughts"
+                },
+                {
+                    "id": "cocreation_to_zixing",
+                    "label": "路牌 · 返回子星",
+                    "targetPlanetId": "zixing"
+                }
+            ]
+        },
+        {
+            "id": "thoughts",
+            "name": "子星的思绪",
+            "constellation": "career",
+            "isCenter": false,
+            "isUnlitSpecial": false,
+            "ready": true,
+            "countsTowardProgress": true,
+            "tagline": "公众号文章与阶段思考，走慢一点想清楚一点。",
+            "outfitId": "cyan_jacket",
+            "bundleName": "planet_thoughts.bundle",
+            "sceneName": "Planet_thoughts",
+            "planetRadius": 40.0,
+            "bgmMood": "inner",
+            "starPos": {
+                "x": -6.800000190734863,
+                "y": 0.44999998807907104,
+                "z": 0.10000000149011612
+            },
+            "colorHex": "#FBE0A8",
+            "items": [
+                {
+                    "id": "thoughts_list",
+                    "title": "公众号「子星的思绪」· 文章总目录",
+                    "category": "微信公众号 · 全部文章",
+                    "summary": "记录想法，也记录变化。点击任意文章卡片可查看摘要并跳转公众号原文（原文链接占位待补）。",
+                    "imagePlaceholder": "公众号「子星的思绪」封面与二维码 · 待补",
+                    "paragraphs": [
+                        "工作之外，我持续运营公众号「子星的思绪」，记录 AI 产品与全栈实践、连续创业的阶段复盘，以及一些还在慢慢生长的想法。",
+                        "这里的每一篇精选卡片都预留了公众号原文跳转入口（第一版链接先占位，待批量导入全部文章列表后一键直达原文）。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "文章 01",
+                            "text": "《把经历变成可以走进去的地方》 · 原文链接待补"
+                        },
+                        {
+                            "date": "文章 02",
+                            "text": "《从 AI 产品经理到 FDE 全栈交付》 · 原文链接待补"
+                        },
+                        {
+                            "date": "文章 03",
+                            "text": "《用 11 个 Skill 搭一条自媒体流》 · 原文链接待补"
+                        },
+                        {
+                            "date": "文章 04",
+                            "text": "《大二开始的九段尝试教会了我什么》 · 原文链接待补"
+                        },
+                        {
+                            "date": "文章 05",
+                            "text": "《给羽毛球馆装上 AI 鹰眼之后》 · 原文链接待补"
+                        },
+                        {
+                            "date": "文章 06",
+                            "text": "《企业落地 AI 避开的五个坑》 · 原文链接待补"
+                        }
+                    ]
+                },
+                {
+                    "id": "thoughts_article_world",
+                    "title": "《把经历变成可以走进去的地方》",
+                    "category": "公众号文章 · 世界观",
+                    "summary": "为什么不想只放一份冷冰冰的简历，而是想造一座可以骑车逛的个人星球。",
+                    "imagePlaceholder": "文章配图与原文链接 · 待补",
+                    "paragraphs": [
+                        "如果一个人做过很多事、喜欢很多东西，一页 PDF 很难装下里面的温度。于是有了把经历变成 13 颗小星球的念头。",
+                        "公众号原文跳转链接：待补（敬请微信搜索关注「子星的思绪」）。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "栏目",
+                            "text": "子星的思绪 · 世界观与创作手记"
+                        },
+                        {
+                            "date": "原文链接",
+                            "text": "待补（点击将跳转微信公众号原文）"
+                        }
+                    ]
+                },
+                {
+                    "id": "thoughts_article_fde",
+                    "title": "《从 AI 产品经理到 FDE 全栈交付》",
+                    "category": "公众号文章 · 职业思考",
+                    "summary": "谈需求澄清、架构落地、评测闭环，以及怎样把 AI 做成业务真正离不开的工具。",
+                    "imagePlaceholder": "文章配图与原文链接 · 待补",
+                    "paragraphs": [
+                        "从产品定义走到代码实现与私有化交付，最大的收获是学会同时站在业务方和工程系统的视角看问题。",
+                        "公众号原文跳转链接：待补（敬请微信搜索关注「子星的思绪」）。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "栏目",
+                            "text": "子星的思绪 · AI 交付与全栈实战"
+                        },
+                        {
+                            "date": "原文链接",
+                            "text": "待补（点击将跳转微信公众号原文）"
+                        }
+                    ]
+                },
+                {
+                    "id": "thoughts_article_skills",
+                    "title": "《用 11 个 Skill 搭一条自媒体流》",
+                    "category": "公众号文章 · AI 工作流",
+                    "summary": "从选题日报到口播脚本、视频分析与档案维护，拆解个人可复用的内容工作流。",
+                    "imagePlaceholder": "文章配图与原文链接 · 待补",
+                    "paragraphs": [
+                        "与其每次都从零写提示词，不如把稳定的经验固化成一套会随着复盘不断进化的 Skill 卡牌。",
+                        "公众号原文跳转链接：待补（也可前往 AI 实验室的 Skill 卡牌墙互动体验）。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "栏目",
+                            "text": "子星的思绪 · 工作流拆解"
+                        },
+                        {
+                            "date": "原文链接",
+                            "text": "待补（点击将跳转微信公众号原文）"
+                        }
+                    ]
+                },
+                {
+                    "id": "thoughts_reading_nook",
+                    "title": "露天阅读角 · 慢下来想清楚",
+                    "category": "空间角落 · 思考时刻",
+                    "summary": "一张温润的木质阅读椅、一摞笔记和一杯热茶，抬头能看见盘旋的纸飞机。",
+                    "imagePlaceholder": "阅读角落插画 · 待补",
+                    "paragraphs": [
+                        "希望每次回头翻看这些文章，都能看见自己理解世界的方式发生了什么变化。",
+                        "点击书报亭里的任意文章封面，亭顶的折纸飞机都会随微风加速盘旋。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "微信公众号",
+                            "text": "子星的思绪（文章列表同步方式待补）"
+                        }
+                    ]
+                }
+            ],
+            "signposts": [
+                {
+                    "id": "thoughts_to_ailab",
+                    "label": "路牌 · 前往 AI 实验室",
+                    "targetPlanetId": "ai_lab"
+                },
+                {
+                    "id": "thoughts_to_study",
+                    "label": "路牌 · 前往书房",
+                    "targetPlanetId": "study"
+                },
+                {
+                    "id": "thoughts_to_zixing",
+                    "label": "路牌 · 返回子星",
+                    "targetPlanetId": "zixing"
+                }
+            ]
+        },
+        {
+            "id": "garage",
+            "name": "车库",
+            "constellation": "life",
+            "isCenter": false,
+            "isUnlitSpecial": false,
+            "ready": true,
+            "countsTowardProgress": true,
+            "tagline": "时光车库：骑过的车、赛道装备，以及出发时的引擎声。",
+            "outfitId": "leather_jacket",
+            "bundleName": "planet_garage.bundle",
+            "sceneName": "Planet_garage",
+            "planetRadius": 65.0,
+            "bgmMood": "garage",
+            "starPos": {
+                "x": 6.800000190734863,
+                "y": 0.6499999761581421,
+                "z": -0.10000000149011612
+            },
+            "colorHex": "#A6D98C",
+            "items": [
+                {
+                    "id": "garage_scout",
+                    "title": "印第安侦察兵 · 默认座驾",
+                    "category": "巡航机车 · 收藏主角",
+                    "summary": "酒红油箱、镀铬双排气、白边胎、高透风挡，后座靠背坐着一只小猴子，车把上是一只卡皮巴拉。",
+                    "imagePlaceholder": "印第安侦察兵实拍特写 · 待补",
+                    "paragraphs": [
+                        "穿越星空的默认座驾。酒红色油箱配大头饰印花，低趴修长的巡航姿态，挂上两侧黑色硬壳边包就能出发。",
+                        "点击车身或旁边的点火柱（靠近按 E），可以拧动钥匙听一声 V-Twin 点火轰鸣；故事文字与实拍照片待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "外观",
+                            "text": "酒红漆面 · 白边胎 · 右侧双镀铬排气 · 高透风挡"
+                        },
+                        {
+                            "date": "同行",
+                            "text": "后座棕色毛绒小猴子 · 车把卡皮巴拉"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "实拍照片与骑行日记待补"
+                        }
+                    ]
+                },
+                {
+                    "id": "garage_cruiser_early",
+                    "title": "时光车路 · 黑色复古巡航",
+                    "category": "巡航记忆 · 时光车库",
+                    "summary": "沿时光车路排开的第一段骑行记忆，黑色车身与镀铬双排气的经典轮廓。",
+                    "imagePlaceholder": "复古巡航实拍照片 · 待补",
+                    "paragraphs": [
+                        "每一辆曾经拥有的车，都沿着这颗大半径星球的弧形车道依次停放。",
+                        "照片与这段时期的骑行经历待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "状态",
+                            "text": "曾经拥有 · 照片与故事待补"
+                        }
+                    ]
+                },
+                {
+                    "id": "garage_supercub",
+                    "title": "黄色小弯梁",
+                    "category": "日常骑行 · 时光车库",
+                    "summary": "轻快明亮的黄色小弯梁，车头挂着编织菜篮，穿街过巷最自在。",
+                    "imagePlaceholder": "黄色弯梁实拍照片 · 待补",
+                    "paragraphs": [
+                        "不是只有大排量才快乐，这辆轻巧的小车装下了很多日常的微风与晚霞。",
+                        "实拍照片与具体故事待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "状态",
+                            "text": "曾经拥有 · 照片与故事待补"
+                        }
+                    ]
+                },
+                {
+                    "id": "garage_track",
+                    "title": "赛道车与专业装备区",
+                    "category": "赛道 · 装备",
+                    "summary": "仿赛、连体赛车服与压弯时的全神贯注。走进这片区域会自动换上赛车连体服。",
+                    "imagePlaceholder": "赛道实拍与装备陈列 · 待补",
+                    "paragraphs": [
+                        "巡航是看风景，赛道是把注意力全部收回到刹车点、倾角与走线。",
+                        "赛道照片、圈速记录与装备故事待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "换装",
+                            "text": "靠近赛道区自动切换「赛车连体服」"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "赛道实拍照片与时间线待补"
+                        }
+                    ]
+                },
+                {
+                    "id": "garage_f0",
+                    "title": "那台开爆缸的比亚迪 F0",
+                    "category": "四轮记忆 · 小互动",
+                    "summary": "引擎盖冒出一小缕白烟，记录年轻时最难忘的一次抛锚。点击车身看它再次冒烟。",
+                    "imagePlaceholder": "小车纪念照片 · 待补",
+                    "paragraphs": [
+                        "车库里不只放着拉风的车，也留着这台曾经陪伴折腾、最后把发动机开爆缸的黄色小车。",
+                        "完整故事与照片待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "小互动",
+                            "text": "点击车身触发引擎盖白烟喷发"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "爆缸当天详细经历与照片待补"
+                        }
+                    ]
+                },
+                {
+                    "id": "garage_suv",
+                    "title": "时光车路 · 四轮与远行",
+                    "category": "四轮记忆 · 时光车库",
+                    "summary": "从代步小车、新能源车到方正硬朗的 SUV，记录四轮陪伴过的路程。",
+                    "imagePlaceholder": "四轮车辆实拍照片 · 待补",
+                    "paragraphs": [
+                        "沿着车道走到末端，两轮与四轮的时光连成一整条弧线。",
+                        "车辆实拍与品牌细节照片到达后再补充对应标识位。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "待补",
+                            "text": "各台四轮实拍照片与年份记录待补"
+                        }
+                    ]
+                },
+                {
+                    "id": "garage_bicycle",
+                    "title": "黑金公路自行车",
+                    "category": "两轮骑行 · 装备区",
+                    "summary": "没有引擎的两轮自由，停在车库大厅门前，随时可以轻装出发。",
+                    "imagePlaceholder": "公路车实拍照片 · 待补",
+                    "paragraphs": [
+                        "靠双腿踩出风声的感觉，和拧油门同样让人着迷。",
+                        "骑行路线与实拍照片待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "待补",
+                            "text": "骑行记录与照片待补"
+                        }
+                    ]
+                }
+            ],
+            "signposts": [
+                {
+                    "id": "garage_to_travel",
+                    "label": "路牌 · 骑行去旅行",
+                    "targetPlanetId": "travel"
+                },
+                {
+                    "id": "garage_to_ai_lab",
+                    "label": "路牌 · 前往 AI 实验室",
+                    "targetPlanetId": "ai_lab"
+                },
+                {
+                    "id": "garage_to_zixing",
+                    "label": "路牌 · 返回子星",
+                    "targetPlanetId": "zixing"
+                }
+            ]
+        },
+        {
+            "id": "dojo",
+            "name": "道场",
+            "constellation": "life",
+            "isCenter": false,
+            "isUnlitSpecial": false,
+            "ready": true,
+            "countsTowardProgress": true,
+            "tagline": "从小习武：剑道、散打擂台、拳击沙袋与自宅健身角。",
+            "outfitId": "cyan_jacket",
+            "bundleName": "planet_dojo.bundle",
+            "sceneName": "Planet_dojo",
+            "planetRadius": 42.0,
+            "bgmMood": "warm",
+            "starPos": {
+                "x": 6.5,
+                "y": 2.950000047683716,
+                "z": -0.10000000149011612
+            },
+            "colorHex": "#B6DE9E",
+            "items": [
+                {
+                    "id": "dojo_kendo_zone",
+                    "title": "剑道场与护具台",
+                    "category": "运动 · 剑道",
+                    "summary": "剑道河南省队成员：一柄竹刀、一套护具，练的是专注与气合。",
+                    "imagePlaceholder": "剑道护具、竹刀与训练照片 · 待补",
+                    "paragraphs": [
+                        "从小习武，后来走进剑道场。每次穿戴好面、甲、垂，双手握稳竹刀，世界都会安静下来。",
+                        "点击木架旁的竹刀可以挥出一次「面」斩击。具体练习年份、比赛与证书照片待后续补齐。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "头衔",
+                            "text": "剑道河南省队成员"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "剑道训练现场、护具与比赛照片"
+                        }
+                    ]
+                },
+                {
+                    "id": "dojo_sanda_ring",
+                    "title": "散打擂台",
+                    "category": "运动 · 散打",
+                    "summary": "散打国家二级运动员、散打二级裁判：站上擂台，也执裁擂台。",
+                    "imagePlaceholder": "散打比赛与执裁现场照片 · 待补",
+                    "paragraphs": [
+                        "从小习武的底色，在散打擂台上化成步法、距离感与冷静判断。",
+                        "既是散打国家二级运动员，也考取了散打二级裁判，从选手和裁判两个视角看懂对抗。比赛与执裁实拍待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "运动员",
+                            "text": "散打国家二级运动员"
+                        },
+                        {
+                            "date": "裁判",
+                            "text": "散打二级裁判"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "比赛与裁判执裁现场照片"
+                        }
+                    ]
+                },
+                {
+                    "id": "dojo_punching_bag",
+                    "title": "拳击沙袋区",
+                    "category": "运动 · 拳击",
+                    "summary": "点击沙袋出拳连击，把精力都打进清脆的节奏里。",
+                    "imagePlaceholder": "拳套与沙袋训练照片 · 待补",
+                    "paragraphs": [
+                        "一根悬吊重沙袋，是释放压力与保持爆发力最直接的方式。点击沙袋可以体验连击摇摆反馈。",
+                        "拳击训练记录、装备细节与实拍照片待后续补齐。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "互动",
+                            "text": "点击沙袋触发摆动与连击反馈"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "拳套装备与训练实拍照片"
+                        }
+                    ]
+                },
+                {
+                    "id": "dojo_home_gym",
+                    "title": "自宅小健身区",
+                    "category": "运动 · 健身",
+                    "summary": "划船机、动感单车与反光电镀银色哑铃架，还原家里搭过的小健身房。",
+                    "imagePlaceholder": "自宅小健身房布置与训练照 · 待补",
+                    "paragraphs": [
+                        "按自己家里搭过的小健身房布置：一台划船机、一台脚蹬动感单车，还有一排亮闪闪的反光电镀哑铃。",
+                        "墙上挂着留给训练照与阶段记录的相框，实拍照片筛选后替换进这里。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "器械",
+                            "text": "划船机 · 动感单车 · 反光电镀哑铃"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "自宅健身房实拍与训练墙照片"
+                        }
+                    ]
+                }
+            ],
+            "signposts": [
+                {
+                    "id": "dojo_to_badminton",
+                    "label": "路牌 · 前往羽毛球",
+                    "targetPlanetId": "badminton"
+                },
+                {
+                    "id": "dojo_to_zixing",
+                    "label": "路牌 · 返回子星",
+                    "targetPlanetId": "zixing"
+                }
+            ]
+        },
+        {
+            "id": "badminton",
+            "name": "羽毛球",
+            "constellation": "life",
+            "isCenter": false,
+            "isUnlitSpecial": false,
+            "ready": true,
+            "countsTowardProgress": true,
+            "tagline": "阳光木亭球场、挥拍击球，与通往球馆和鹰眼系统的路牌。",
+            "outfitId": "cyan_jacket",
+            "bundleName": "planet_badminton.bundle",
+            "sceneName": "Planet_badminton",
+            "planetRadius": 40.0,
+            "bgmMood": "warm",
+            "starPos": {
+                "x": 3.0999999046325684,
+                "y": 2.549999952316284,
+                "z": 0.10000000149011612
+            },
+            "colorHex": "#C2E6AA",
+            "items": [
+                {
+                    "id": "badminton_hawkeye_review",
+                    "title": "鹰眼复盘画面（占位）",
+                    "category": "互动 · 轨迹与热区",
+                    "summary": "挥拍击球后弹出的复盘视图：落点轨迹、热区统计与动作回看（演示数据待补）。",
+                    "imagePlaceholder": "羽毛球鹰眼系统复盘界面截图 · 待补",
+                    "paragraphs": [
+                        "刚才那一记扣杀已经落点记录完成！正式版将在这里接入真实羽毛球鹰眼复盘系统的落点热区与飞行轨迹截图。",
+                        "这颗星球是连接「生活·运动」「创业街区（羽毛球馆）」「AI 实验室（鹰眼复盘系统）」三条线的起点。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "互动",
+                            "text": "挥拍击球 -> 羽毛球飞跃球网 -> 弹出复盘视图"
+                        },
+                        {
+                            "date": "串联",
+                            "text": "场边路牌直通创业街区与 AI 实验室"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "真实鹰眼轨迹热区图与比赛复盘视频"
+                        }
+                    ]
+                },
+                {
+                    "id": "badminton_court_story",
+                    "title": "阳光球场与场边照片",
+                    "category": "运动 · 羽毛球",
+                    "summary": "从热爱打球，到真正经营 2500㎡ 羽毛球馆，再到用 AI 做复盘系统。",
+                    "imagePlaceholder": "羽毛球场与挥拍实拍照片 · 待补",
+                    "paragraphs": [
+                        "羽毛球不只是周末出汗的爱好，它把运动、实体场馆经营与计算机视觉项目自然串成了一条完整的经历。",
+                        "球场边的相框已预留好位置，待照片筛选完成后补齐实拍瞬间。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "球馆",
+                            "text": "延伸至创业街区的 2500㎡ 羽毛球馆（在营）"
+                        },
+                        {
+                            "date": "技术",
+                            "text": "延伸至 AI 实验室的独立鹰眼复盘系统"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "球场实拍照片与场边高光瞬间"
+                        }
+                    ]
+                },
+                {
+                    "id": "badminton_courtside_bench",
+                    "title": "场边休息长椅与球包",
+                    "category": "球场角落 · 装备",
+                    "summary": "打完一局坐下喘口气，看看下一拍还能怎么打得更稳。",
+                    "imagePlaceholder": "羽毛球拍与装备特写 · 待补",
+                    "paragraphs": [
+                        "露天阳光木亭旁的长椅与球包，保留轻松明亮的周末打球氛围。",
+                        "球拍与装备实拍照片待后续补齐。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "待补",
+                            "text": "常用球拍与球包照片"
+                        }
+                    ]
+                }
+            ],
+            "signposts": [
+                {
+                    "id": "badminton_to_founder_street",
+                    "label": "路牌 · 创业街区（羽毛球馆）",
+                    "targetPlanetId": "founder_street"
+                },
+                {
+                    "id": "badminton_to_ai_lab",
+                    "label": "路牌 · AI 实验室（鹰眼系统）",
+                    "targetPlanetId": "ai_lab"
+                },
+                {
+                    "id": "badminton_to_dojo",
+                    "label": "路牌 · 前往道场",
+                    "targetPlanetId": "dojo"
+                }
+            ]
+        },
+        {
+            "id": "photography",
+            "name": "摄影",
+            "constellation": "life",
+            "isCenter": false,
+            "isUnlitSpecial": false,
+            "ready": true,
+            "countsTowardProgress": true,
+            "tagline": "PS → PR → AE → 人像影棚 → 器材柜 → 航拍：一条全部亮着的创作之路。",
+            "outfitId": "cyan_jacket",
+            "bundleName": "planet_photography.bundle",
+            "sceneName": "Planet_photography",
+            "planetRadius": 45.0,
+            "bgmMood": "warm",
+            "starPos": {
+                "x": 3.299999952316284,
+                "y": 0.05000000074505806,
+                "z": 0.15000000596046448
+            },
+            "colorHex": "#9AD4BE",
+            "items": [
+                {
+                    "id": "photo_station_ps",
+                    "title": "第一站 · 修图台（PS）",
+                    "category": "创作之路 01 · Photoshop",
+                    "summary": "从自学 Photoshop 做名片与海报起步，走进视觉表达的世界。",
+                    "imagePlaceholder": "PS 平面设计与调色代表作 · 待补",
+                    "paragraphs": [
+                        "整条创作之路从修图台开始：最早自学 Photoshop 做名片和海报，慢慢摸索色彩、光影与构图。",
+                        "虽然按第一次接触的顺序排在起点，但后来这些本事都是并行一起用的。作品实拍待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "起点",
+                            "text": "自学 Photoshop，从名片、海报与调色起步"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "平面设计与精修前后对比作品"
+                        }
+                    ]
+                },
+                {
+                    "id": "photo_station_pr",
+                    "title": "第二站 · 剪辑台（PR）",
+                    "category": "创作之路 02 · Premiere",
+                    "summary": "把画面串成节奏与故事，也曾通过剪辑教学积累早期关注。",
+                    "imagePlaceholder": "视频剪辑时间线与作品截图 · 待补",
+                    "paragraphs": [
+                        "在剪辑台上把零散镜头变成有呼吸感的影像；早期也曾分享视频剪辑教学，把经验拆解给更多人看。",
+                        "代表视频作品截图与链接待后续补齐。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "方向",
+                            "text": "视频剪辑与早期剪辑教学内容"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "代表视频作品精选"
+                        }
+                    ]
+                },
+                {
+                    "id": "photo_station_ae",
+                    "title": "第三站 · 特效台（AE）",
+                    "category": "创作之路 03 · After Effects",
+                    "summary": "动效包装与合成，让想法突破实拍的边界。",
+                    "imagePlaceholder": "AE 动效与合成作品截图 · 待补",
+                    "paragraphs": [
+                        "从平面到动态包装与合成，补齐视觉表达的另一块拼图。",
+                        "动效作品片段待后续筛选补齐。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "方向",
+                            "text": "动效包装与画面合成"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "代表特效片段"
+                        }
+                    ]
+                },
+                {
+                    "id": "photo_station_studio",
+                    "title": "第四站 · 人像影棚与第一次接单",
+                    "category": "创作之路 04 · 起点故事",
+                    "summary": "前一天脚受伤肿得很严重，第二天还是缠着绷带去了——「第一次嘛，我不能放人家鸽子」。",
+                    "imagePlaceholder": "人像影棚与第一次接单纪念照 · 待补",
+                    "paragraphs": [
+                        "大学时第一次接摄影助理的活，前一天脚受伤肿得挺严重，第二天还是缠着绷带按时到了拍摄现场——「第一次嘛，我不能放人家鸽子」。",
+                        "后来给院系老师搭网课和直播场景、接商业与人像拍摄，答应的事一定做到。代表人像作品待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "约定",
+                            "text": "第一次接摄影单：脚伤缠绷带按时赴约"
+                        },
+                        {
+                            "date": "大学期间",
+                            "text": "人像拍摄、活动记录与网课/直播场景搭建"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "人像精选作品与现场纪念照"
+                        }
+                    ]
+                },
+                {
+                    "id": "photo_station_cabinet",
+                    "title": "第五站 · 摄影器材柜与取景台",
+                    "category": "创作之路 05 · 器材与作品",
+                    "summary": "陈列陪伴过的相机家族：索尼、富士、佳能、拍立得、Insta360 X3、GoPro 与老式数码相机。",
+                    "imagePlaceholder": "各台相机实拍与对应经典作品 · 待补",
+                    "paragraphs": [
+                        "暖木器材柜里摆着陪伴过不同阶段的影像设备（各机身品牌标识位已预留，待实拍照片到齐后按实物贴花补准）。",
+                        "点击柜前的三脚架相机可以举起取景、触发快门闪光；走到终点回望整条路，六个角落始终同时亮着。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "器材陈列",
+                            "text": "索尼 / 富士 / 佳能 / 拍立得 / Insta360 X3 / GoPro / 老式数码相机"
+                        },
+                        {
+                            "date": "标识位",
+                            "text": "真实品牌 logo 贴花位已留空，待实拍照片到齐后补准"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "可确认机型的经典作品与实拍图"
+                        }
+                    ]
+                },
+                {
+                    "id": "photo_station_drone",
+                    "title": "第六站 · 航拍起飞点（无人机）",
+                    "category": "创作之路 06 · 航拍",
+                    "summary": "点击无人机放飞升空，从空中俯瞰整条亮着的创作之路。",
+                    "imagePlaceholder": "大疆无人机航拍代表作 · 待补",
+                    "paragraphs": [
+                        "创作之路的终点是一块温暖发光的航拍起飞坪。点击无人机，四枚螺旋桨启动，升空盘旋俯瞰脚下六座灯火通明的站点。",
+                        "大疆无人机品牌标识位与精选航拍作品待实拍照片到齐后补齐。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "器材",
+                            "text": "大疆无人机（机身标识位待实拍补准）"
+                        },
+                        {
+                            "date": "互动",
+                            "text": "点击无人机升空盘旋，俯瞰整条创作之路"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "航拍风光与城市视角代表作"
+                        }
+                    ]
+                }
+            ],
+            "signposts": [
+                {
+                    "id": "photography_to_travel",
+                    "label": "路牌 · 前往旅行",
+                    "targetPlanetId": "travel"
+                },
+                {
+                    "id": "photography_to_zixing",
+                    "label": "路牌 · 返回子星",
+                    "targetPlanetId": "zixing"
+                }
+            ]
+        },
+        {
+            "id": "bartending",
+            "name": "调酒",
+            "constellation": "life",
+            "isCenter": false,
+            "isUnlitSpecial": false,
+            "ready": true,
+            "countsTowardProgress": true,
+            "tagline": "复古酒柜、家庭吧台，和一本学会一款就点亮一款的调酒手册。",
+            "outfitId": "cyan_jacket",
+            "bundleName": "planet_bartending.bundle",
+            "sceneName": "Planet_bartending",
+            "planetRadius": 40.0,
+            "bgmMood": "warm",
+            "starPos": {
+                "x": 7.5,
+                "y": -1.9500000476837158,
+                "z": 0.10000000149011612
+            },
+            "colorHex": "#E8B88C",
+            "items": [
+                {
+                    "id": "bar_recipe_handbook",
+                    "title": "翻开的调酒手册",
+                    "category": "互动 · 正在精进",
+                    "summary": "刚买的一本调酒手册：还没有固定拿手招牌，学会一款，就在吧台上点亮一款配方。",
+                    "imagePlaceholder": "自调鸡尾酒成品与手册实拍 · 待补",
+                    "paragraphs": [
+                        "这本摊开在吧台上的调酒手册是星球的主互动：每次点击手册，就会在吧台上方点亮一颗配方星光，并晃动雪克壶。",
+                        "目前正处于慢慢试、慢慢学的阶段，每真正学会一款鸡尾酒，就把它的真实配方和照片补进来点亮。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "互动",
+                            "text": "点击翻开的手册，逐一点亮 5 款正在学习的配方星光"
+                        },
+                        {
+                            "date": "状态",
+                            "text": "进度保存在本地浏览器，随时继续点亮"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "第一杯拿手招牌酒成品照与配方笔记"
+                        }
+                    ]
+                },
+                {
+                    "id": "bar_vintage_cabinet",
+                    "title": "复古酒柜",
+                    "category": "家庭吧台 · 藏酒",
+                    "summary": "曾经空着的复古酒柜，现在摆满各种白酒、啤酒与洋酒。",
+                    "imagePlaceholder": "家里复古酒柜与藏酒实拍 · 待补",
+                    "paragraphs": [
+                        "把家里那只复古酒柜搬到了星球上，暖灯下排满不同瓶型与琥珀色、翡翠色、青瓷色的酒瓶。",
+                        "按约定不写每瓶酒的来历，留出轻松小酌的余地；真实酒标贴花待实拍照片到齐后补准。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "品类",
+                            "text": "白酒、洋酒、啤酒与各类基酒收藏"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "酒柜实景与藏酒照片墙"
+                        }
+                    ]
+                },
+                {
+                    "id": "bar_counter_tools",
+                    "title": "家庭吧台与调酒工具",
+                    "category": "家庭吧台 · 器皿",
+                    "summary": "雪克壶、量酒器、宽口蝶形杯与三张木高脚凳，随时开一盏暖灯。",
+                    "imagePlaceholder": "家庭吧台与酒具特写 · 待补",
+                    "paragraphs": [
+                        "纯粹属于生活爱好的家庭吧台，暖木台面配黄铜脚踏，摆齐雪克壶、盎司杯与古典杯。",
+                        "吧台实拍照片与酒墙照片待筛选后补齐。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "道具",
+                            "text": "波士顿雪克壶 · 黄铜量酒器 · 蝶形鸡尾酒杯"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "家庭吧台与藏酒照片墙实拍"
+                        }
+                    ]
+                }
+            ],
+            "signposts": [
+                {
+                    "id": "bartending_to_garage",
+                    "label": "路牌 · 前往车库",
+                    "targetPlanetId": "garage"
+                },
+                {
+                    "id": "bartending_to_zixing",
+                    "label": "路牌 · 返回子星",
+                    "targetPlanetId": "zixing"
+                }
+            ]
+        },
+        {
+            "id": "travel",
+            "name": "旅行",
+            "constellation": "life",
+            "isCenter": false,
+            "isUnlitSpecial": false,
+            "ready": true,
+            "countsTowardProgress": true,
+            "tagline": "一颗插满小旗子的小地球仪，按「年-月 地点」展开旅途照片。",
+            "outfitId": "cyan_jacket",
+            "bundleName": "planet_travel.bundle",
+            "sceneName": "Planet_travel",
+            "planetRadius": 42.0,
+            "bgmMood": "warm",
+            "starPos": {
+                "x": 2.700000047683716,
+                "y": -2.8499999046325684,
+                "z": -0.10000000149011612
+            },
+            "colorHex": "#9DD8B2",
+            "items": [
+                {
+                    "id": "travel_flag_01",
+                    "title": "旅途坐标 01 · 北京",
+                    "category": "地球仪插旗 · 旅途相册",
+                    "summary": "点击小旗子展开旅途明信片，照片按「年-月 地点」分组（照片与文字待补）。",
+                    "imagePlaceholder": "年-月 北京 · 旅途照片待补",
+                    "paragraphs": [
+                        "这颗星球本身是一座手绘地球仪，每一面插在陆地上的小旗子都对应一段走过的路。",
+                        "照片与这段旅程的时间记录待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "年-月 待补",
+                            "text": "北京 · 旅途照片分组占位"
+                        }
+                    ]
+                },
+                {
+                    "id": "travel_flag_02",
+                    "title": "旅途坐标 02 · 中原故里",
+                    "category": "地球仪插旗 · 旅途相册",
+                    "summary": "从出发的地方看世界，照片按「年-月 地点」归档（待补）。",
+                    "imagePlaceholder": "年-月 郑州 · 旅途照片待补",
+                    "paragraphs": [
+                        "每一次远行前后，都会回到这面小旗子标记的起点。",
+                        "实拍照片与旅途随笔待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "年-月 待补",
+                            "text": "郑州 · 旅途照片分组占位"
+                        }
+                    ]
+                },
+                {
+                    "id": "travel_flag_03",
+                    "title": "旅途坐标 03 · 江南水乡",
+                    "category": "地球仪插旗 · 旅途相册",
+                    "summary": "石桥、微风与晴朗的傍晚，照片与年月待补。",
+                    "imagePlaceholder": "年-月 江南 · 旅途照片待补",
+                    "paragraphs": [
+                        "点击小旗子，在地球仪上方弹出一张旅途明信片。",
+                        "具体时间、地点细节与精选摄影作品待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "年-月 待补",
+                            "text": "江南 · 旅途照片分组占位"
+                        }
+                    ]
+                },
+                {
+                    "id": "travel_flag_04",
+                    "title": "旅途坐标 04 · 彩云之南",
+                    "category": "地球仪插旗 · 旅途相册",
+                    "summary": "高原晴空与环湖公路，照片与年月待补。",
+                    "imagePlaceholder": "年-月 云南 · 旅途照片待补",
+                    "paragraphs": [
+                        "适合放慢脚步、抬头看云海的地方。",
+                        "旅途照片与年份月份记录待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "年-月 待补",
+                            "text": "云南 · 旅途照片分组占位"
+                        }
+                    ]
+                },
+                {
+                    "id": "travel_flag_05",
+                    "title": "旅途坐标 05 · 川西高原",
+                    "category": "地球仪插旗 · 旅途相册",
+                    "summary": "雪山垭口与盘山弯道，照片与年月待补。",
+                    "imagePlaceholder": "年-月 川西 · 旅途照片待补",
+                    "paragraphs": [
+                        "翻过山脊看到阳光洒满草坡的那一刻，就像站在这颗小星球上。",
+                        "高原旅途照片与时间线待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "年-月 待补",
+                            "text": "川西 · 旅途照片分组占位"
+                        }
+                    ]
+                },
+                {
+                    "id": "travel_flag_06",
+                    "title": "旅途坐标 06 · 辽阔西北",
+                    "category": "地球仪插旗 · 旅途相册",
+                    "summary": "草原、湖泊与一望无际的公路，照片与年月待补。",
+                    "imagePlaceholder": "年-月 西北 · 旅途照片待补",
+                    "paragraphs": [
+                        "风吹草低、远处雪山映在蓝天里的辽阔记忆。",
+                        "精选旅拍与时间线待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "年-月 待补",
+                            "text": "西北 · 旅途照片分组占位"
+                        }
+                    ]
+                },
+                {
+                    "id": "travel_flag_07",
+                    "title": "旅途坐标 07 · 南海海岸",
+                    "category": "地球仪插旗 · 旅途相册",
+                    "summary": "碧海、椰风与暖金色日落，照片与年月待补。",
+                    "imagePlaceholder": "年-月 海岸 · 旅途照片待补",
+                    "paragraphs": [
+                        "沿着海岸线慢慢骑行和吹海风的日子。",
+                        "海边照片与日期分组待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "年-月 待补",
+                            "text": "海岸 · 旅途照片分组占位"
+                        }
+                    ]
+                },
+                {
+                    "id": "travel_flag_08",
+                    "title": "旅途坐标 08 · 远方群岛",
+                    "category": "地球仪插旗 · 旅途相册",
+                    "summary": "跨过蔚蓝海面的另一片风景，照片与年月待补。",
+                    "imagePlaceholder": "年-月 远方 · 旅途照片待补",
+                    "paragraphs": [
+                        "地球仪上留给更多远方足迹的位置，以后走过哪里，就再插上一面新的小旗子。",
+                        "照片与时间线待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "年-月 待补",
+                            "text": "远方 · 旅途照片分组占位"
+                        }
+                    ]
+                },
+                {
+                    "id": "travel_suitcase",
+                    "title": "出发的行李箱与指南针",
+                    "category": "旅行地标 · 装备",
+                    "summary": "随时打包出发的复古行李箱，记录每一段在路上的心情。",
+                    "imagePlaceholder": "旅行随身装备照片 · 待补",
+                    "paragraphs": [
+                        "每一段旅程结束后，照片都会按「年-月 地点」整理到这颗小地球仪的旗帜里。",
+                        "更多旅行清单与照片待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "整理规则",
+                            "text": "按「年-月 地点」分组展示，去除定位信息"
+                        }
+                    ]
+                }
+            ],
+            "signposts": [
+                {
+                    "id": "travel_to_photography",
+                    "label": "路牌 · 旅途摄影作品",
+                    "targetPlanetId": "photography"
+                },
+                {
+                    "id": "travel_to_garage",
+                    "label": "路牌 · 回到时光车库",
+                    "targetPlanetId": "garage"
+                },
+                {
+                    "id": "travel_to_zixing",
+                    "label": "路牌 · 返回子星",
+                    "targetPlanetId": "zixing"
+                }
+            ]
+        },
+        {
+            "id": "pets",
+            "name": "宠物",
+            "constellation": "life",
+            "isCenter": false,
+            "isUnlitSpecial": false,
+            "ready": true,
+            "countsTowardProgress": true,
+            "tagline": "一间洒满阳光的温暖小屋，住着八只小猫和两只小狗——点一只，它会跑过来蹭你。",
+            "outfitId": "cyan_jacket",
+            "bundleName": "planet_pets.bundle",
+            "sceneName": "Planet_pets",
+            "planetRadius": 40.0,
+            "bgmMood": "warm",
+            "starPos": {
+                "x": 5.400000095367432,
+                "y": -3.3499999046325684,
+                "z": 0.15000000596046448
+            },
+            "colorHex": "#BCE2B6",
+            "items": [
+                {
+                    "id": "pet_cat_1",
+                    "title": "小猫 1 号（名字待补）",
+                    "category": "猫咪卡片 · 1 / 8",
+                    "summary": "暖橘色条纹小猫，最爱在阳光地毯边打盹。点它一下，它会跑过来蹭你。",
+                    "imagePlaceholder": "小猫 1 号实拍照片 · 待补",
+                    "paragraphs": [
+                        "毛孩子小屋里的第 1 位小居民，名字、品种与陪伴时光待筛选相册后补齐。",
+                        "点击小屋里的它，它会迈着小碎步跑过来蹭蹭你，再次点击即可打开这张专属卡片。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "待补",
+                            "text": "补充名字、性格关键词与实拍萌照"
+                        }
+                    ]
+                },
+                {
+                    "id": "pet_cat_2",
+                    "title": "小猫 2 号（名字待补）",
+                    "category": "猫咪卡片 · 2 / 8",
+                    "summary": "黑白色礼服小猫，尾巴总是高高翘起。点它一下，它会跑过来蹭你。",
+                    "imagePlaceholder": "小猫 2 号实拍照片 · 待补",
+                    "paragraphs": [
+                        "毛孩子小屋里的第 2 位小居民，名字与日常趣事待补。",
+                        "每只陪伴过的小猫都在这里留有一张温暖的小卡片。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "待补",
+                            "text": "补充名字与实拍照片"
+                        }
+                    ]
+                },
+                {
+                    "id": "pet_cat_3",
+                    "title": "小猫 3 号（名字待补）",
+                    "category": "猫咪卡片 · 3 / 8",
+                    "summary": "蓬松奶油色小猫，爱窝在软软的圆垫里。点它一下，它会跑过来蹭你。",
+                    "imagePlaceholder": "小猫 3 号实拍照片 · 待补",
+                    "paragraphs": [
+                        "毛孩子小屋里的第 3 位小居民，名字与照片待补。",
+                        "阳光照进小屋时，它最喜欢在猫爬架旁伸懒腰。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "待补",
+                            "text": "补充名字与实拍照片"
+                        }
+                    ]
+                },
+                {
+                    "id": "pet_cat_4",
+                    "title": "小猫 4 号（名字待补）",
+                    "category": "猫咪卡片 · 4 / 8",
+                    "summary": "柔和雾灰色小猫，圆圆的眼睛透着好奇。点它一下，它会跑过来蹭你。",
+                    "imagePlaceholder": "小猫 4 号实拍照片 · 待补",
+                    "paragraphs": [
+                        "毛孩子小屋里的第 4 位小居民，名字与照片待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "待补",
+                            "text": "补充名字与实拍照片"
+                        }
+                    ]
+                },
+                {
+                    "id": "pet_cat_5",
+                    "title": "小猫 5 号（名字待补）",
+                    "category": "猫咪卡片 · 5 / 8",
+                    "summary": "暖焦糖色小猫，喜欢守在猫爬架旁观察大家。点它一下，它会跑过来蹭你。",
+                    "imagePlaceholder": "小猫 5 号实拍照片 · 待补",
+                    "paragraphs": [
+                        "毛孩子小屋里的第 5 位小居民，名字与照片待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "待补",
+                            "text": "补充名字与实拍照片"
+                        }
+                    ]
+                },
+                {
+                    "id": "pet_cat_6",
+                    "title": "小猫 6 号（名字待补）",
+                    "category": "猫咪卡片 · 6 / 8",
+                    "summary": "银灰虎斑气质的小猫，步伐轻悄悄的。点它一下，它会跑过来蹭你。",
+                    "imagePlaceholder": "小猫 6 号实拍照片 · 待补",
+                    "paragraphs": [
+                        "毛孩子小屋里的第 6 位小居民，名字与照片待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "待补",
+                            "text": "补充名字与实拍照片"
+                        }
+                    ]
+                },
+                {
+                    "id": "pet_cat_7",
+                    "title": "小猫 7 号（名字待补）",
+                    "category": "猫咪卡片 · 7 / 8",
+                    "summary": "浅蜜桃奶茶色小猫，喜欢趴在温暖的地毯中央。点它一下，它会跑过来蹭你。",
+                    "imagePlaceholder": "小猫 7 号实拍照片 · 待补",
+                    "paragraphs": [
+                        "毛孩子小屋里的第 7 位小居民，名字与照片待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "待补",
+                            "text": "补充名字与实拍照片"
+                        }
+                    ]
+                },
+                {
+                    "id": "pet_cat_8",
+                    "title": "小猫 8 号（名字待补）",
+                    "category": "猫咪卡片 · 8 / 8",
+                    "summary": "温柔可可色小猫，安安静静却很粘人。点它一下，它会跑过来蹭你。",
+                    "imagePlaceholder": "小猫 8 号实拍照片 · 待补",
+                    "paragraphs": [
+                        "毛孩子小屋里的第 8 位小居民，名字与照片待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "待补",
+                            "text": "补充名字与实拍照片"
+                        }
+                    ]
+                },
+                {
+                    "id": "pet_dog_1",
+                    "title": "小狗 1 号（名字待补）",
+                    "category": "狗狗卡片 · 1 / 2",
+                    "summary": "笑眯眯的暖金毛发小狗，永远精力满满。点它一下，它会摇着尾巴跑过来蹭你。",
+                    "imagePlaceholder": "小狗 1 号实拍照片 · 待补",
+                    "paragraphs": [
+                        "毛孩子小屋里的第 1 位狗狗伙伴，名字与陪伴照片待补。",
+                        "只要你走近并点一下它，它就会开心地一路小跑过来围着你转圈蹭蹭。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "待补",
+                            "text": "补充名字、品种与实拍照片"
+                        }
+                    ]
+                },
+                {
+                    "id": "pet_dog_2",
+                    "title": "小狗 2 号（名字待补）",
+                    "category": "狗狗卡片 · 2 / 2",
+                    "summary": "温柔大耳朵奶油金毛小狗，像一团会呼吸的小太阳。点它一下，它会跑过来蹭你。",
+                    "imagePlaceholder": "小狗 2 号实拍照片 · 待补",
+                    "paragraphs": [
+                        "毛孩子小屋里的第 2 位狗狗伙伴，名字与陪伴照片待补。",
+                        "和小屋里八只小猫一起，把这颗星球变成最治愈的角落。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "待补",
+                            "text": "补充名字、品种与实拍照片"
+                        }
+                    ]
+                }
+            ],
+            "signposts": [
+                {
+                    "id": "pets_to_travel",
+                    "label": "路牌 · 前往旅行",
+                    "targetPlanetId": "travel"
+                },
+                {
+                    "id": "pets_to_zixing",
+                    "label": "路牌 · 返回子星",
+                    "targetPlanetId": "zixing"
+                }
+            ]
+        },
+        {
+            "id": "study",
+            "name": "书房",
+            "constellation": "inner",
+            "isCenter": false,
+            "isUnlitSpecial": false,
+            "ready": true,
+            "countsTowardProgress": true,
+            "tagline": "影响过我的书、书法台与还在思考的问题。",
+            "outfitId": "cyan_jacket",
+            "bundleName": "planet_study.bundle",
+            "sceneName": "Planet_study",
+            "planetRadius": 40.0,
+            "bgmMood": "inner",
+            "starPos": {
+                "x": -7.099999904632568,
+                "y": -2.450000047683716,
+                "z": 0.15000000596046448
+            },
+            "colorHex": "#9EC6F2",
+            "items": [
+                {
+                    "id": "study_calligraphy",
+                    "title": "书法台 · 笔墨宣纸",
+                    "category": "核心小互动 · 书法角",
+                    "summary": "胡桃木书案、毛笔架、端砚与宣纸卷轴；铺放硬笔书法作品位，毛笔作品实拍待补。",
+                    "imagePlaceholder": "硬笔书法作品实拍（毛笔作品待补）",
+                    "paragraphs": [
+                        "一方安静的书法书案，配齐笔架、端砚、青瓷水盂与宣纸长卷。快节奏的折腾之外，写字是把心重新按回纸面的方式。",
+                        "点击书案上的宣纸卷轴，可以在硬笔书法与毛笔习字两幅卷轴之间舒展切换（实拍作品图后续直接替换占位）。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "硬笔书法",
+                            "text": "已有实拍照片，待筛图导入展示"
+                        },
+                        {
+                            "date": "毛笔习字",
+                            "text": "模拟风格陈设已就位，照片找到后补入"
+                        }
+                    ]
+                },
+                {
+                    "id": "study_wenwan",
+                    "title": "文玩雅集 · 多宝格",
+                    "category": "内心收藏 · 案头清供",
+                    "summary": "摆在书法台旁的木质多宝格，收纳日常把玩的核桃、手串、茶器与玉石小物。",
+                    "imagePlaceholder": "文玩藏品实拍照片 · 待补",
+                    "paragraphs": [
+                        "文玩不单独成星，就安安静静摆在书案触手可及的地方。每一件器物都在时间里慢慢留下温润的包浆。",
+                        "具体物件实拍照片与细节说明将在照片筛选阶段补充。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "陈列状态",
+                            "text": "多宝格与绘本风格器物已布置，实拍图待补"
+                        }
+                    ]
+                },
+                {
+                    "id": "study_books",
+                    "title": "影响过我的书与还在想的问题",
+                    "category": "阅读与思考 · 内心星座",
+                    "summary": "一面满载故事的落地书架，和一本翻开的思考手账。",
+                    "imagePlaceholder": "书单封面与读书笔记 · 待补",
+                    "paragraphs": [
+                        "书架收录不同阶段影响过自己的书，案头手账记着至今仍在反复追问的几个问题：什么是真正能长期积累的事？怎样把热爱、技术与生活安放得更自在？",
+                        "完整书单、书评摘录与思考卡片内容均已结构化预留，后续只需更新清单即可呈现。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "书单",
+                            "text": "精选影响过我的书 · 目录待补"
+                        },
+                        {
+                            "date": "思考题",
+                            "text": "阶段性未完待续的问题清单 · 待补"
+                        }
+                    ]
+                }
+            ],
+            "signposts": [
+                {
+                    "id": "study_to_mailbox",
+                    "label": "路牌 · 前往信箱",
+                    "targetPlanetId": "mailbox"
+                },
+                {
+                    "id": "study_to_thoughts",
+                    "label": "路牌 · 前往子星的思绪",
+                    "targetPlanetId": "thoughts"
+                },
+                {
+                    "id": "study_to_zixing",
+                    "label": "路牌 · 返回子星",
+                    "targetPlanetId": "zixing"
+                }
+            ]
+        },
+        {
+            "id": "mailbox",
+            "name": "信箱",
+            "constellation": "inner",
+            "isCenter": false,
+            "isUnlitSpecial": false,
+            "ready": true,
+            "countsTowardProgress": true,
+            "tagline": "访客的来信，以及写给未来的自己。",
+            "outfitId": "cyan_jacket",
+            "bundleName": "planet_mailbox.bundle",
+            "sceneName": "Planet_mailbox",
+            "planetRadius": 40.0,
+            "bgmMood": "inner",
+            "starPos": {
+                "x": -4.400000095367432,
+                "y": -3.1500000953674316,
+                "z": -0.10000000149011612
+            },
+            "colorHex": "#B6D4F8",
+            "items": [
+                {
+                    "id": "mailbox_future_letter",
+                    "title": "给未来的信",
+                    "category": "核心小互动 · 时光信件",
+                    "summary": "一封封写给几年后自己的信，点击邮筒可放飞一封星光信件飞向云海。",
+                    "imagePlaceholder": "手写信纸插画 · 静态展示样式（待补正文）",
+                    "paragraphs": [
+                        "「给未来的自己：愿你在走了很远的路之后，依然记得站在草坡上抬头看星时的清澈与好奇。」",
+                        "第一版先完整呈现「给未来的信」的场景陈设与卡片展示样式（不接后端），后续会陆续补充真实写给未来的信件正文。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "2026 · 封存",
+                            "text": "第一封给未来的信（正文待补，静态展示样式）"
+                        },
+                        {
+                            "date": "交互提示",
+                            "text": "点击红色圆顶大邮筒，放飞星光信封飘向星空"
+                        }
+                    ]
+                },
+                {
+                    "id": "mailbox_guestbook",
+                    "title": "访客留言板（展示样式）",
+                    "category": "访客来信 · 审核后公开",
+                    "summary": "暖光小邮亭里的绘本风留言墙，展示审核后公开的访客明信片样式（暂未接后端）。",
+                    "imagePlaceholder": "访客明信片墙展示 · 待接入收信服务",
+                    "paragraphs": [
+                        "未来会接入带防垃圾机制的小型收信服务，由子星亲自阅读并审核后公开展示在留言墙上。",
+                        "目前如果想联系我，可以直接发邮件至 xuanmaosen@gmail.com，或在微信公众号搜索「子星的思绪」。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "展示样式",
+                            "text": "「沿着草坡走过一圈，像翻完一本温暖的绘本。」（静态示例）"
+                        },
+                        {
+                            "date": "邮箱联系",
+                            "text": "xuanmaosen@gmail.com"
+                        },
+                        {
+                            "date": "公众号",
+                            "text": "子星的思绪"
+                        }
+                    ]
+                }
+            ],
+            "signposts": [
+                {
+                    "id": "mailbox_to_study",
+                    "label": "路牌 · 前往书房",
+                    "targetPlanetId": "study"
+                },
+                {
+                    "id": "mailbox_to_zixing",
+                    "label": "路牌 · 返回子星",
+                    "targetPlanetId": "zixing"
+                }
+            ]
+        },
+        {
+            "id": "growing",
+            "name": "✧ 正在生长",
+            "constellation": "inner",
+            "isCenter": false,
+            "isUnlitSpecial": true,
+            "ready": false,
+            "countsTowardProgress": false,
+            "tagline": "一颗还没点亮的星，留给未来长出来的新故事。",
+            "outfitId": "cyan_jacket",
+            "bundleName": "",
+            "sceneName": "",
+            "planetRadius": 40.0,
+            "bgmMood": "inner",
+            "starPos": {
+                "x": -1.7999999523162842,
+                "y": -3.549999952316284,
+                "z": 0.15000000596046448
+            },
+            "colorHex": "#FCE29E",
+            "items": [],
+            "signposts": []
+        }
+    ],
+    "interiors": [
+        {
+            "id": "garage_hall",
+            "parentPlanetId": "garage",
+            "name": "时光车库 · 收藏展厅",
+            "tagline": "门外是一间小车房，推开门却是装下机车、装备与路亚竿的大展厅。",
+            "bundleName": "interior_garage_hall.bundle",
+            "sceneName": "Interior_garage_hall",
+            "outfitId": "racing_suit",
+            "items": [
+                {
+                    "id": "hall_helmet_wall",
+                    "title": "骑行装备与路亚竿陈列墙",
+                    "category": "室内陈列 · 装备",
+                    "summary": "巡航皮衣、赛道装备、手套与路亚竿整齐排开。",
+                    "imagePlaceholder": "装备墙与路亚竿照片 · 待补",
+                    "paragraphs": [
+                        "车库大厅里收着骑行装备、赛道护具，还有一整套陪着去水边放空的路亚竿。",
+                        "实拍照片与装备故事待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "换装",
+                            "text": "进入室内展厅自动切换「赛车连体服」"
+                        },
+                        {
+                            "date": "待补",
+                            "text": "装备墙实拍与路亚故事待补"
+                        }
+                    ]
+                },
+                {
+                    "id": "hall_workbench",
+                    "title": "改装与贴花工具台",
+                    "category": "室内陈列 · 细节",
+                    "summary": "边包贴纸、风挡贴花与保养记录本。",
+                    "imagePlaceholder": "工具台与贴花特写 · 待补",
+                    "paragraphs": [
+                        "印第安侦察兵的边包贴纸、风挡卡通贴花与日常保养工具都放在这里。",
+                        "各台车的保养时间线与骑行照片待补。"
+                    ],
+                    "timeline": [
+                        {
+                            "date": "待补",
+                            "text": "实拍照片与里程记录待补"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "resume": {
+        "name": "轩茂森（子星）",
+        "currentRole": "现任北京某金融头部服务商 · AI 项目组负责人",
+        "headline": "把想法，做成能用的产品。",
+        "intro": "从大二开始连续创业，从 AI 产品经理走向 AI 全栈开发与 FDE 交付。关注需求怎样变成清晰可落地的方案，也关注产品上线后是否真正好用。",
+        "email": "xuanmaosen@gmail.com",
+        "wechat": "子星的思绪",
+        "education": "郑州大学 · 本科",
+        "highlights": [
+            "散打国家二级运动员 · 散打二级裁判 · 剑道河南省队成员",
+            "连续创业者（在营：会计公司 / 2,500㎡ 羽毛球馆 / 网络科技公司）"
+        ],
+        "experience": [
+            {
+                "title": "AI 项目组负责人（FDE）",
+                "company": "北京某金融头部服务商",
+                "period": "在任",
+                "text": "负责从需求澄清、架构设计、RAG 与多智能体实现到评测集建设、私有化部署与客户交付，推动 AI 在传统金融与业务场景落地。"
+            },
+            {
+                "title": "AI 产品经理负责人",
+                "company": "某 AI 公司",
+                "period": "过往",
+                "text": "主导用户需求梳理、产品边界定义、原型与研发推进，交付场馆通用型 AI 中台、传统企业智能体与 AI Marketing 模块。"
+            },
+            {
+                "title": "独立项目与连续创业",
+                "company": "个人与合作项目",
+                "period": "大学二年级至今",
+                "text": "独立开发羽毛球鹰眼复盘系统、CareTalk 与本地口播自动剪辑；沉淀 15+ 自媒体与工程 Skill 工作流；与 Monica 共创 AI 实践课程。"
+            }
+        ],
+        "skills": [
+            {
+                "title": "产品与交付",
+                "text": "需求拆解、产品定义、原型与 PRD、FDE 客户交付与闭环迭代。"
+            },
+            {
+                "title": "AI 应用工程",
+                "text": "RAG、Agent、多智能体编排、知识治理、评测体系与链路追踪。"
+            },
+            {
+                "title": "全栈与部署",
+                "text": "Python、TypeScript、React、Unity、Docker、业务接口集成与私有化部署。"
+            },
+            {
+                "title": "AI 开发工作流",
+                "text": "熟练运用 Codex、Claude Code 与自定义 Skills 编排端到端研发交付。"
+            }
+        ]
+    }
+}

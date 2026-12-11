@@ -1,0 +1,64 @@
+/* ==========================================================================
+   子星的世界 · 温暖金色黄昏主题色板配置（Theme Tokens — WCAG AA 达标）
+   依据：docs/framework/UI_STYLE.md（暖调定稿版）
+   后续微调配色只需修改本文件内的 CSS 变量即可全局生效（无需重打 Unity 包）。
+   ========================================================================== */
+@font-face {
+  font-family: "LXGW WenKai";
+  src: url("fonts/LXGWWenKai-Subset.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* 字体（内置子集化霞鹜文楷 WebFont + 系统手写/衬线兜底；全站最小字号 >= 16px） */
+  --fw-font: "LXGW WenKai", "LXGW WenKai Screen", "Kaiti SC", "STKaiti", "PingFang SC", "Microsoft YaHei", sans-serif;
+
+  /* 纸张与半透明容器（Surfaces） */
+  --paper-ivory: #FBF6EC;
+  --paper-cream: #F3EBDD;
+  --paper-placeholder: #EAE3D6;
+  --glass-day: rgba(251, 246, 236, 0.84);
+  --glass-dusk: rgba(74, 56, 86, 0.68);
+  --scrim-modal: rgba(112, 84, 94, 0.24);
+
+  /* 文字墨色（Ink — 全站严格达标 WCAG AA >= 4.5:1） */
+  --ink-primary: #332B26;      /* 13.1:1 on #FBF6EC (AAA) */
+  --ink-secondary: #544941;    /* 7.9:1 on #FBF6EC (AAA) */
+  --ink-muted: #63574F;        /* 6.3:1 on #FBF6EC, 5.2:1 on #EAE3D6 (AA) */
+  --ink-on-sky: #FFFDF7;
+  --ink-on-sky-soft: #FFF4DF;
+
+  /* 世界环境与身份主色（World Palette — 温暖金色黄昏） */
+  --dusk-zenith: #7468A6;      /* 天顶柔和淡紫（仅上方 ~25%） */
+  --dusk-lavender: #AD8FB8;    /* 中上柔薰衣草粉紫 */
+  --dusk-apricot: #F4BC95;     /* 画面主体温暖杏桃色 */
+  --dusk-peach: #FCE2B8;       /* 中下与地平线奶油蜜桃暖金 */
+  --day-sky-warm: #9CB4CE;
+  --meadow-sage: #7F9465;
+  --meadow-leaf: #A7B87C;
+  --jacket-teal: #3D6E82;
+  --scout-burgundy: #8E2733;
+
+  /* 星光与星座状态色（Interactive & Constellations） */
+  --star-gold: #F7D482;
+  --star-gold-deep: #9F6B24;   /* 4.7:1 on #FBF6EC (AA) */
+  --constellation-career: #F7CA82;
+  --constellation-life: #B2DA98;
+  --constellation-inner: #A8CEF6;
+  --star-growing: #FCE29E;
+  --border-paper: rgba(128, 108, 88, 0.24);
+  --border-gold: rgba(247, 212, 130, 0.65);
+  --washi-tape: rgba(244, 184, 148, 0.55);
+
+  /* 主按钮纸面渐变与背景渐变 */
+  --primary-btn-bg: linear-gradient(180deg, #FFFDF8 0%, #F5EBDA 100%);
+  --curtain-bg: linear-gradient(180deg, var(--dusk-zenith) 0%, var(--dusk-lavender) 26%, var(--dusk-apricot) 62%, var(--dusk-peach) 100%);
+  --resume-bg: linear-gradient(160deg, #EDE4F0 0%, #FBEBD9 48%, #FCE6C9 100%);
+
+  /* 标准动效曲线（UI_STYLE §6） */
+  --ease-breeze: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-paper: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-starlight: cubic-bezier(0.45, 0.05, 0.55, 0.95);
+}

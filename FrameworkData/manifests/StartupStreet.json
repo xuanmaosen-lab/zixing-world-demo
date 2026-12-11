@@ -1,0 +1,166 @@
+{
+  "id": "founder_street",
+  "folderName": "StartupStreet",
+  "displayName": "创业街区",
+  "tagline": "从大二开始的一条弧形街，九间店面记录九段不同的尝试。",
+  "sceneName": "Planet_founder_street",
+  "bundleName": "planet_founder_street.bundle",
+  "radius": 55.0,
+  "outfitId": "cyan_jacket",
+  "bgmMood": "warm",
+  "status": "ready",
+  "items": [
+    {
+      "id": "street_01_photo",
+      "title": "社恐摄影工作室",
+      "category": "创业第 1 站 · 已结业",
+      "summary": "创业街区的起点，挂着旧招牌、卷帘门半拉。",
+      "imagePlaceholder": "社恐摄影工作室记忆照片 · 待补",
+      "paragraphs": [
+        "从大二开始的第一间小店。卷帘门半拉着，留住最初带着相机出发的勇气。",
+        "具体经历与老照片待补。"
+      ],
+      "timeline": [
+        { "date": "状态", "text": "已结业 · 挂旧招牌、半拉卷帘门" },
+        { "date": "待补", "text": "创业故事与实拍照片待补" }
+      ]
+    },
+    {
+      "id": "street_02_media",
+      "title": "自媒体工作室",
+      "category": "创业第 2 站 · 已结业",
+      "summary": "一段关于内容创作与表达的早期尝试（旧店名待找）。",
+      "imagePlaceholder": "自媒体工作室记忆照片 · 待补",
+      "paragraphs": [
+        "招牌上暂时留白，等翻出当年的记录再补回原名。",
+        "这段经历的故事与照片待补。"
+      ],
+      "timeline": [
+        { "date": "状态", "text": "已结业 · 原店名待补" },
+        { "date": "待补", "text": "内容作品与故事待补" }
+      ]
+    },
+    {
+      "id": "street_03_kungfu",
+      "title": "功夫小子",
+      "category": "创业第 3 站 · 武馆 · 已结业",
+      "summary": "把从小习武的热爱做成一间武馆。",
+      "imagePlaceholder": "功夫小子武馆照片 · 待补",
+      "paragraphs": [
+        "木质旧招牌挂在门楣上，半拉的卷帘门后是曾经充满汗水与呐喊的训练场。",
+        "这段武馆故事与照片待补。"
+      ],
+      "timeline": [
+        { "date": "状态", "text": "已结业 · 武馆" },
+        { "date": "待补", "text": "故事与照片待补" }
+      ]
+    },
+    {
+      "id": "street_04_camp",
+      "title": "露营地",
+      "category": "创业第 4 站 · 户外 · 已结业",
+      "summary": "天幕、串灯与草坪，把户外生活搬进现实的一次尝试。",
+      "imagePlaceholder": "露营地实拍照片 · 待补",
+      "paragraphs": [
+        "关于星空、篝火与周末微风的一段户外创业经历。",
+        "照片与故事待补。"
+      ],
+      "timeline": [
+        { "date": "状态", "text": "已结业 · 户外露营地" },
+        { "date": "待补", "text": "照片与故事待补" }
+      ]
+    },
+    {
+      "id": "street_05_bar",
+      "title": "酒吧",
+      "category": "创业第 5 站 · 已结业",
+      "summary": "暖暗灯光与碰杯声，也是调酒爱好的起点之一。",
+      "imagePlaceholder": "酒吧记忆照片 · 待补",
+      "paragraphs": [
+        "卷帘门半拉，留下一盏微暖的记忆壁灯。点击店面可以让橱窗暖灯再次亮起。",
+        "故事与照片待补。"
+      ],
+      "timeline": [
+        { "date": "状态", "text": "已结业 · 酒吧" },
+        { "date": "待补", "text": "故事与照片待补" }
+      ]
+    },
+    {
+      "id": "street_06_accounting",
+      "title": "会计公司",
+      "category": "创业第 6 站 · 在营",
+      "summary": "亮灯开门的在营店面，稳扎稳打的长期业务。",
+      "imagePlaceholder": "会计公司场景图 · 待补",
+      "paragraphs": [
+        "街区里第一间持续亮着暖灯的店面，稳健运转至今（第一版仅展示业务类型）。",
+        "简介与图文待补。"
+      ],
+      "timeline": [
+        { "date": "状态", "text": "✦ 在营 · 亮灯开门" },
+        { "date": "待补", "text": "更多介绍待补" }
+      ]
+    },
+    {
+      "id": "street_07_badminton",
+      "title": "羽毛球馆",
+      "category": "创业第 7 站 · 在营",
+      "summary": "亮灯开门的 2500㎡ 羽毛球馆，也催生了后来的鹰眼复盘系统。",
+      "imagePlaceholder": "羽毛球馆实景照片 · 待补",
+      "paragraphs": [
+        "这间持续亮灯的球馆，串联起羽毛球星球与 AI 实验室里的鹰眼复盘系统（第一版仅展示类型）。",
+        "球馆实拍与故事待补。"
+      ],
+      "timeline": [
+        { "date": "状态", "text": "✦ 在营 · 亮灯开门" },
+        { "date": "联动", "text": "连接「羽毛球」与「AI 实验室 · 鹰眼复盘系统」" }
+      ]
+    },
+    {
+      "id": "street_08_mcn",
+      "title": "三少传媒",
+      "category": "创业第 8 站 · MCN · 已结业",
+      "summary": "一段深耕内容生态与团队协作的 MCN 探索。",
+      "imagePlaceholder": "三少传媒记忆照片 · 待补",
+      "paragraphs": [
+        "旧招牌安静地挂在街尾前一站，这段经历沉淀成了后来做自媒体 AI 工作流的底层认知。",
+        "故事与照片待补。"
+      ],
+      "timeline": [
+        { "date": "状态", "text": "已结业 · MCN" },
+        { "date": "待补", "text": "故事与照片待补" }
+      ]
+    },
+    {
+      "id": "street_09_tech",
+      "title": "网络科技公司",
+      "category": "创业第 9 站 · 在营 · 街尾",
+      "summary": "街尾亮灯开门的在营站点，门外路牌直通 AI 实验室。",
+      "imagePlaceholder": "网络科技公司场景图 · 待补",
+      "paragraphs": [
+        "九段创业走到了街尾，暖光照亮了通往技术与 AI 产品的新方向（第一版仅展示类型）。",
+        "沿着门外路牌，可以直接骑车穿越前往「AI 实验室」。"
+      ],
+      "timeline": [
+        { "date": "状态", "text": "✦ 在营 · 亮灯开门" },
+        { "date": "下一站", "text": "街尾路牌直通「AI 实验室」" }
+      ]
+    }
+  ],
+  "signposts": [
+    {
+      "id": "street_to_ai_lab",
+      "label": "街尾路牌 · 前往 AI 实验室",
+      "targetPlanetId": "ai_lab"
+    },
+    {
+      "id": "street_to_badminton",
+      "label": "路牌 · 前往羽毛球星球",
+      "targetPlanetId": "badminton"
+    },
+    {
+      "id": "street_to_zixing",
+      "label": "路牌 · 返回子星",
+      "targetPlanetId": "zixing"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "bartending",
+  "folderName": "Bartending",
+  "displayName": "调酒",
+  "tagline": "复古酒柜、家庭吧台，和一本学会一款就点亮一款的调酒手册。",
+  "sceneName": "Planet_bartending",
+  "bundleName": "planet_bartending.bundle",
+  "radius": 40.0,
+  "outfitId": "cyan_jacket",
+  "bgmMood": "warm",
+  "status": "ready",
+  "items": [
+    {
+      "id": "bar_recipe_handbook",
+      "title": "翻开的调酒手册",
+      "category": "互动 · 正在精进",
+      "summary": "刚买的一本调酒手册：还没有固定拿手招牌，学会一款，就在吧台上点亮一款配方。",
+      "imagePlaceholder": "自调鸡尾酒成品与手册实拍 · 待补",
+      "paragraphs": [
+        "这本摊开在吧台上的调酒手册是星球的主互动：每次点击手册，就会在吧台上方点亮一颗配方星光，并晃动雪克壶。",
+        "目前正处于慢慢试、慢慢学的阶段，每真正学会一款鸡尾酒，就把它的真实配方和照片补进来点亮。"
+      ],
+      "timeline": [
+        { "date": "互动", "text": "点击翻开的手册，逐一点亮 5 款正在学习的配方星光" },
+        { "date": "状态", "text": "进度保存在本地浏览器，随时继续点亮" },
+        { "date": "待补", "text": "第一杯拿手招牌酒成品照与配方笔记" }
+      ]
+    },
+    {
+      "id": "bar_vintage_cabinet",
+      "title": "复古酒柜",
+      "category": "家庭吧台 · 藏酒",
+      "summary": "曾经空着的复古酒柜，现在摆满各种白酒、啤酒与洋酒。",
+      "imagePlaceholder": "家里复古酒柜与藏酒实拍 · 待补",
+      "paragraphs": [
+        "把家里那只复古酒柜搬到了星球上，暖灯下排满不同瓶型与琥珀色、翡翠色、青瓷色的酒瓶。",
+        "按约定不写每瓶酒的来历，留出轻松小酌的余地；真实酒标贴花待实拍照片到齐后补准。"
+      ],
+      "timeline": [
+        { "date": "品类", "text": "白酒、洋酒、啤酒与各类基酒收藏" },
+        { "date": "待补", "text": "酒柜实景与藏酒照片墙" }
+      ]
+    },
+    {
+      "id": "bar_counter_tools",
+      "title": "家庭吧台与调酒工具",
+      "category": "家庭吧台 · 器皿",
+      "summary": "雪克壶、量酒器、宽口蝶形杯与三张木高脚凳，随时开一盏暖灯。",
+      "imagePlaceholder": "家庭吧台与酒具特写 · 待补",
+      "paragraphs": [
+        "纯粹属于生活爱好的家庭吧台，暖木台面配黄铜脚踏，摆齐雪克壶、盎司杯与古典杯。",
+        "吧台实拍照片与酒墙照片待筛选后补齐。"
+      ],
+      "timeline": [
+        { "date": "道具", "text": "波士顿雪克壶 · 黄铜量酒器 · 蝶形鸡尾酒杯" },
+        { "date": "待补", "text": "家庭吧台与藏酒照片墙实拍" }
+      ]
+    }
+  ],
+  "signposts": [
+    { "id": "bartending_to_garage", "label": "路牌 · 前往车库", "targetPlanetId": "garage" },
+    { "id": "bartending_to_zixing", "label": "路牌 · 返回子星", "targetPlanetId": "zixing" }
+  ]
+}

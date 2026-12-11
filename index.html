@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>子星的世界 · 个人星球</title>
+    <link rel="shortcut icon" href="TemplateData/favicon.ico">
+    <link rel="stylesheet" href="TemplateData/style.css">
+  
+    <!-- FRAMEWORK_OVERLAY_INJECTED -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <link rel="stylesheet" href="framework_theme.css">
+    <link rel="stylesheet" href="framework_overlay.css">
+    <script src="framework_overlay.js"></script>
+</head>
+  <body>
+
+<!-- 1. 绘本风静态首屏加载幕布（零外链，瞬间首帧） -->
+<div id="fw-curtain">
+  <svg id="fw-curtain-art" viewBox="0 0 360 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <radialGradient id="gHalo" cx="50%" cy="62%" r="48%">
+        <stop offset="0%" stop-color="#FCE1B8" stop-opacity="0.72"/>
+        <stop offset="55%" stop-color="#F4B894" stop-opacity="0.22"/>
+        <stop offset="100%" stop-color="#555591" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="gPlanet" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#485678"/>
+        <stop offset="100%" stop-color="#282E4C"/>
+      </linearGradient>
+    </defs>
+    <circle cx="180" cy="142" r="108" fill="url(#gHalo)"/>
+    <g fill="#FFFBF2" opacity="0.92">
+      <circle cx="54" cy="44" r="2.2"/><circle cx="96" cy="28" r="1.5"/><circle cx="144" cy="52" r="1.8"/>
+      <circle cx="222" cy="34" r="2.4"/><circle cx="274" cy="56" r="1.6"/><circle cx="310" cy="36" r="2.1"/>
+      <circle cx="72" cy="96" r="1.4"/><circle cx="294" cy="102" r="1.7"/>
+    </g>
+    <path d="M54 44 L96 28 L144 52 M222 34 L274 56 L310 36" stroke="#F5CE78" stroke-opacity="0.40" stroke-width="1.2" stroke-dasharray="4 5" fill="none"/>
+    <circle cx="180" cy="168" r="78" fill="url(#gPlanet)"/>
+    <path d="M138 98 C134 84 146 74 156 80 C164 72 176 80 171 92 C176 98 168 106 160 104 L158 112 L152 112 L150 103 Z" fill="#2E3C56"/>
+    <path d="M202 103 L202 88 L216 78 L230 88 L230 104 Z" fill="#2E3C56"/>
+    <rect x="212" y="92" width="7" height="7" rx="1.5" fill="#F5CE78"/>
+    <circle cx="179" cy="83" r="4.2" fill="#F5CE78"/>
+    <path d="M174 96 C174 88 184 88 184 96 Z" fill="#32415E"/>
+  </svg>
+  <div id="fw-curtain-label">✦ 正在点亮你的星球… ✦</div>
+  <div id="fw-curtain-bar"><div id="fw-curtain-fill"></div></div>
+  <div id="fw-curtain-sub">12% · 正在预热星图与光影</div>
+  <svg id="fw-curtain-clouds" viewBox="0 0 1440 220" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M0 155 Q180 95 360 140 T760 128 T1140 142 T1440 115 L1440 220 L0 220 Z" fill="#FFF2DC" fill-opacity="0.72"/>
+    <path d="M0 182 Q240 132 520 168 T1020 158 T1440 165 L1440 220 L0 220 Z" fill="#FFF8EC" fill-opacity="0.92"/>
+  </svg>
+</div>
+
+<!-- 全局绘本中文叠层 HUD（对齐 UI_STYLE.md） -->
+<div id="fw-hud">
+  <div id="fw-top-right">
+    <button id="fw-btn-credits" class="fw-pill-btn" type="button" aria-label="致谢与素材署名">
+      <svg class="fw-ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+      <span>致谢</span>
+    </button>
+    <button id="fw-btn-resume" class="fw-pill-btn">
+      <svg class="fw-ico" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+      <span>跳过，直接看简历</span>
+    </button>
+    <button id="fw-btn-mute" class="fw-pill-btn fw-icon-circle" aria-label="静音">
+      <svg class="fw-ico" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+    </button>
+  </div>
+
+  <div id="fw-top-left">
+    <div id="fw-nav-row">
+      <button id="fw-btn-starmap" class="fw-pill-btn" style="display:none">
+        <svg class="fw-ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3"/><path d="M12 19v3"/><path d="m4.93 4.93 2.12 2.12"/><path d="m16.95 16.95 2.12 2.12"/><path d="M2 12h3"/><path d="M19 12h3"/></svg>
+        <span>星图</span>
+        <span class="fw-keycap">Esc</span>
+      </button>
+      <button id="fw-btn-exit-interior" class="fw-pill-btn" style="display:none">
+        <svg class="fw-ico" viewBox="0 0 24 24"><path d="M13 4h3a2 2 0 0 1 2 2v14"/><path d="M2 20h3"/><path d="M13 20h9"/><path d="M10 12v.01"/><path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z"/></svg>
+        <span>返回星球</span>
+      </button>
+    </div>
+    <div id="fw-planet-banner" class="hidden">
+      <div id="fw-planet-title"></div>
+      <div id="fw-planet-sub"></div>
+    </div>
+  </div>
+
+  <div id="fw-opening-ui" class="hidden">
+    <div id="fw-opening-greeting">嗨，我是子星</div>
+    <div id="fw-opening-caption" style="display:none"></div>
+    <button id="fw-opening-start" class="fw-primary-pill"><span class="star">✦</span> 开始</button>
+    <button id="fw-opening-skip" class="fw-pill-btn">跳过开场 →</button>
+  </div>
+
+  <div id="fw-starmap-ui" class="hidden">
+    <div id="fw-starmap-header">✦ 星图 · 子星的小宇宙</div>
+    <div id="fw-starmap-labels"></div>
+    <div id="fw-starmap-guide">鼠标悬停查看星球 · 点击任意星球骑车前往 · ✧ 正在生长留给未来</div>
+    <div id="fw-star-tooltip" class="hidden">
+      <div id="fw-star-tooltip-name"></div>
+      <div id="fw-star-tooltip-tag"></div>
+      <div id="fw-star-tooltip-status"></div>
+    </div>
+  </div>
+  <div id="fw-progress-badge" class="hidden">✦ 已点亮 0 / 13</div>
+
+  <div id="fw-warp-ui" class="hidden">
+    <div id="fw-warp-card">
+      <div id="fw-warp-eyebrow">✦ 正在穿越星空 · 印第安侦察兵</div>
+      <div id="fw-warp-headline">
+        <div id="fw-warp-title">车库</div>
+        <div id="fw-warp-tagline">穿越温暖星海，准备落地</div>
+      </div>
+      <div id="fw-warp-track-row">
+        <div id="fw-warp-bar"><div id="fw-warp-fill"></div></div>
+        <div id="fw-warp-pct">星球载入中 15%</div>
+      </div>
+    </div>
+    <button id="fw-warp-skip" class="fw-pill-btn" style="display:none">跳过穿越 <span class="fw-keycap" style="margin-left:4px">Space</span></button>
+  </div>
+
+  <button id="fw-interact-prompt" class="fw-clickable hidden"></button>
+
+  <div id="fw-key-hints" class="hidden">
+    <span class="fw-keycap">WASD</span> <span>或点地面移动</span>
+    <span style="opacity:0.4">·</span>
+    <span class="fw-keycap">鼠标拖拽</span> <span>转视角</span>
+    <span style="opacity:0.4">·</span>
+    <span class="fw-keycap">滚轮</span> <span>缩放</span>
+  </div>
+
+  <div id="fw-landing-flash"></div>
+  <div id="fw-fade-curtain"></div>
+  <div id="fw-toast"></div>
+
+  <!-- 双栏绘本纸张物件卡片（UI_STYLE §4.2.1） -->
+  <div id="fw-card-backdrop" class="hidden">
+    <div id="fw-card-modal">
+      <div id="fw-card-close-wrap">
+        <span class="fw-esc-note">Esc 关闭</span>
+        <button id="fw-card-close" aria-label="关闭">
+          <svg class="fw-ico" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <div class="fw-photo-frame">
+        <div class="fw-washi-tape"></div>
+        <div id="fw-card-photo"></div>
+        <div class="fw-photo-caption"><span id="fw-card-photo-cap"></span><span>图 1 / 1</span></div>
+      </div>
+      <div>
+        <div id="fw-card-category"></div>
+        <div id="fw-card-title"></div>
+        <div id="fw-card-summary"></div>
+        <div id="fw-card-body"></div>
+        <div id="fw-card-timeline"></div>
+        <div id="fw-card-attribution" class="hidden"></div>
+        <div class="fw-card-actions">
+          <button id="fw-card-btn-deep" class="fw-card-btn warm" type="button">✦ 深入查看作品与时间线 →</button>
+          <button id="fw-card-btn-next" class="fw-card-btn" type="button">下一件 →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 致谢与第三方素材署名弹窗（CC BY 4.0 / OFL 1.1 / ISC，3D 与简版均可直接打开） -->
+<div id="fw-credits-backdrop" class="hidden" role="dialog" aria-modal="true" aria-labelledby="fw-credits-title">
+  <div id="fw-credits-modal">
+    <div id="fw-credits-close-wrap">
+      <span class="fw-esc-note">Esc 关闭</span>
+      <button id="fw-credits-close" aria-label="关闭致谢">
+        <svg class="fw-ico" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <div class="fw-credits-eyebrow">✦ 关于与开源致谢 · Credits</div>
+    <h2 id="fw-credits-title">致谢与第三方素材署名</h2>
+    <p id="fw-credits-sub">感谢所有开源字体、图标与 3D 创作者，让这片小宇宙得以温暖呈现。</p>
+    <div id="fw-credits-list"></div>
+  </div>
+</div>
+
+<!-- 纯网页简版简历（UI_STYLE §4.2.3） -->
+<div id="fw-resume-view" class="hidden">
+  <div id="fw-resume-topbar" class="fw-resume-topbar">
+    <button id="fw-resume-top-back" class="fw-resume-top-btn" type="button">
+      <span>← 返回星球</span>
+      <span class="fw-keycap">Esc</span>
+    </button>
+  </div>
+  <div class="fw-resume-paper">
+    <div id="fw-mobile-banner" class="fw-mobile-banner">在电脑上打开可以逛我的星球</div>
+    <div id="fw-resume-content">正在加载简历…</div>
+  </div>
+</div>
+
+    <div id="unity-container" class="unity-desktop">
+      <div id="unity-fullscreen-container">
+        <canvas id="unity-canvas" width="960" height="600" tabindex="-1"></canvas>
+        <div id="unity-loading-container">
+          <div id="unity-loading-bar">
+            <div id="unity-logo"></div>
+            <div id="unity-progress-bar-empty">
+              <div id="unity-progress-bar-full"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="unity-warning"> </div>
+      <div id="unity-footer">
+        <div id="unity-logo-title-footer"></div>
+        <div id="unity-fullscreen-button"></div>
+        <div id="unity-build-title">Zixing Planet Universe</div>
+      </div>
+    </div>
+    <script>
+      let canvas = document.querySelector("#unity-canvas");
+      let fullscreenContainer = document.querySelector("#unity-fullscreen-container");
+
+      // Shows a temporary message banner/ribbon for a few seconds, or
+      // a permanent error message on top of the canvas if type=='error'.
+      // If type=='warning', a yellow highlight color is used.
+      // Modify or remove this function to customize the visually presented
+      // way that non-critical warnings and error messages are presented to the
+      // user.
+      function unityShowBanner(msg, type) {
+        var warningBanner = document.querySelector("#unity-warning");
+        function updateBannerVisibility() {
+          warningBanner.style.display = warningBanner.children.length ? 'block' : 'none';
+        }
+        var div = document.createElement('div');
+        div.innerHTML = msg;
+        warningBanner.appendChild(div);
+        if (type == 'error') div.style = 'background: red; padding: 10px;';
+        else {
+          if (type == 'warning') div.style = 'background: yellow; padding: 10px;';
+          setTimeout(function() {
+            warningBanner.removeChild(div);
+            updateBannerVisibility();
+          }, 5000);
+        }
+        updateBannerVisibility();
+      }
+
+      var buildUrl = "Build";
+      var loaderUrl = buildUrl + "/WebGPU.loader.js";
+      var config = {
+        arguments: [],
+        dataUrl: buildUrl + "/WebGPU.data.unityweb",
+        frameworkUrl: buildUrl + "/WebGPU.framework.js.unityweb",
+        codeUrl: buildUrl + "/WebGPU.wasm.unityweb",
+        streamingAssetsUrl: "StreamingAssets",
+
+        // If you have a custom web site structure, or want to place multiple Unity build instances on the same page,
+        // you can pass fullscreenElementID: "my-unity-fullscreen-container-id", in this configuration field to
+        // explicitly point to the element tree root that is displayed in fullscreen mode.
+        fullscreenElementID: "unity-fullscreen-container",
+
+        companyName: "DefaultCompany",
+        productName: "Zixing Planet Universe",
+        productVersion: "0.1.0",
+        showBanner: unityShowBanner,
+        // errorHandler: function(err, url, line) {
+        //    alert("error " + err + " occurred at line " + line);
+        //    // Return 'true' if you handled this error and don't want Unity
+        //    // to process it further, 'false' otherwise.
+        //    return true;
+        // },
+      };
+
+      // By default, Unity keeps WebGL canvas render target size matched with
+      // the DOM size of the canvas element (scaled by window.devicePixelRatio)
+      // Set this to false if you want to decouple this synchronization from
+      // happening inside the engine, and you would instead like to size up
+      // the canvas DOM size and WebGL render target sizes yourself.
+      // config.matchWebGLToCanvasSize = false;
+
+      // If you would like all file writes inside Unity Application.persistentDataPath
+      // directory to automatically persist so that the contents are remembered when
+      // the user revisits the site the next time, uncomment the following line:
+      // config.autoSyncPersistentDataPath = true;
+      // This autosyncing is currently not the default behavior to avoid regressing
+      // existing user projects that might rely on the earlier manual
+      // JS_FileSystem_Sync() behavior, but in future Unity version, this will be
+      // expected to change.
+
+      if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+        // Mobile device style: fill the whole browser client area with the game canvas:
+
+        var meta = document.createElement('meta');
+        meta.name = 'viewport';
+        meta.content = 'width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes';
+        document.getElementsByTagName('head')[0].appendChild(meta);
+        document.querySelector("#unity-container").className = "unity-mobile";
+        canvas.className = "unity-mobile";
+
+        // To lower canvas resolution on mobile devices to gain some
+        // performance, uncomment the following line:
+        // config.devicePixelRatio = 1;
+
+
+      } else {
+        // Desktop style: Render the game canvas container in a window that can be maximized to fullscreen:
+        fullscreenContainer.style.width = "100vw";
+        fullscreenContainer.style.height = "100vh";
+      }
+
+
+      var script = document.createElement("script");
+      script.src = loaderUrl;
+      script.onload = () => {
+        const loadingContainer = document.querySelector("#unity-loading-container");
+        const progressBarFull = document.querySelector("#unity-progress-bar-full");
+
+        createUnityInstance(canvas, config, (progress) => {
+          if (progress < 1) {
+            loadingContainer.style.display = "block";
+            progressBarFull.style.width = 100 * progress + "%"; window.__setLoadingProgress && window.__setLoadingProgress(progress * 82, "正在点亮你的星球…");
+          } else {
+            loadingContainer.style.display = "none";
+          }
+        }).then((unityInstance) => { window.__unityInstance = unityInstance; window.__spikeReport && window.__spikeReport("LOADED ms=" + Math.round(performance.now())); window.__setLoadingProgress && window.__setLoadingProgress(92, "正在预热光影与草地…"); setTimeout(function(){ window.__onPlanetReady && window.__onPlanetReady(); }, 7000);
+                document.querySelector("#unity-fullscreen-button").onclick = () => {
+                  unityInstance.SetFullscreen(1);
+                };
+
+              }).catch((message) => {
+                if (window.__showWebGPUFallback) { window.__showWebGPUFallback(String(message || "")); } else { alert(message); }
+              });
+            };
+
+      window.__bootUnity3D = function () { if (window.__unityScriptAppended) return; window.__unityScriptAppended = true; document.body.appendChild(script); };
+
+    </script>
+  </body>
+</html>

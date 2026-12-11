@@ -1,0 +1,61 @@
+{
+  "id": "cocreation",
+  "folderName": "CoCreateClassroom",
+  "displayName": "共创教室",
+  "tagline": "与 Monica 共创的 AI 课程，正在筹备中。",
+  "sceneName": "Planet_cocreation",
+  "bundleName": "planet_cocreation.bundle",
+  "radius": 40.0,
+  "outfitId": "cyan_jacket",
+  "bgmMood": "warm",
+  "status": "ready",
+  "items": [
+    {
+      "id": "cocreate_course",
+      "title": "AI 实践课程 · 筹备中",
+      "category": "共创项目 · 事业星座",
+      "summary": "把学会的，变成别人能用的——与 Monica 合作打磨面向真实工作场景的 AI 线上课程。",
+      "imagePlaceholder": "课程大纲与共创现场照片 · 待补",
+      "paragraphs": [
+        "正在与合作者 Monica（拥有新东方及成都头部美业公司运营管理背景，化名）共同打造 AI 实践线上课程。",
+        "我们希望剥掉晦涩的术语，把一线真实工作里跑通的 AI 思考方式、提示词与 Skill 工作流，整理成普通人听得懂、用得上的内容。当前处于筹备打磨阶段，暂无已上线课程或购买入口。"
+      ],
+      "timeline": [
+        { "date": "合作者", "text": "Monica（化名）× 子星" },
+        { "date": "当前状态", "text": "课程大纲与实战案例筹备中（无购买入口）" },
+        { "date": "后续计划", "text": "补齐课程章节试看与共创阶段记录（待补）" }
+      ]
+    },
+    {
+      "id": "cocreate_table",
+      "title": "共创长桌与课程手账",
+      "category": "空间角落 · 筹备笔记",
+      "summary": "一张温暖的木质共创桌，放着正在反复迭代的课程大纲草图与便签。",
+      "imagePlaceholder": "课程手账与大纲草图实拍 · 待补",
+      "paragraphs": [
+        "每一节课程都先从真实工作里遇到的具体问题出发：怎么提问、怎么搭工作流、怎么验证结果，而不是只讲工具按钮。",
+        "点击教室后墙的「共创灵感板」，还可以亲手贴上新的彩色便签，一起见证这门课慢慢长出来。"
+      ],
+      "timeline": [
+        { "date": "模块 01", "text": "建立清晰的 AI 使用直觉（大纲打磨中）" },
+        { "date": "模块 02", "text": "从单次对话到可复用 Skill 工作流（大纲打磨中）" },
+        { "date": "模块 03", "text": "围绕真实业务完成一次完整交付（大纲打磨中）" }
+      ]
+    },
+    {
+      "id": "cocreate_shelf",
+      "title": "教室资料柜 · 筹备档案",
+      "category": "空间角落 · 资料整理",
+      "summary": "收录课程筹备期间沉淀的案例卡片、练习模板与参考书单。",
+      "imagePlaceholder": "教案与资料整理实拍 · 待补",
+      "paragraphs": [
+        "这里是课程的幕后资料角：每一本彩色的文件夹，都对应一个正在内测与打磨的实战小场景。",
+        "等第一期课程正式定稿，这里会陆续放入公开的课前预习清单与实践案例。"
+      ],
+      "timeline": [
+        { "date": "状态", "text": "筹备中 · 资料与实拍图待补" }
+      ]
+    }
+  ],
+  "signposts": []
+}

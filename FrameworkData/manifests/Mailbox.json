@@ -1,0 +1,46 @@
+{
+  "id": "mailbox",
+  "folderName": "Mailbox",
+  "displayName": "信箱",
+  "tagline": "访客的来信，以及写给未来的自己。",
+  "sceneName": "Planet_mailbox",
+  "bundleName": "planet_mailbox.bundle",
+  "radius": 40.0,
+  "outfitId": "cyan_jacket",
+  "bgmMood": "inner",
+  "status": "ready",
+  "items": [
+    {
+      "id": "mailbox_future_letter",
+      "title": "给未来的信",
+      "category": "核心小互动 · 时光信件",
+      "summary": "一封封写给几年后自己的信，点击邮筒可放飞一封星光信件飞向云海。",
+      "imagePlaceholder": "手写信纸插画 · 静态展示样式（待补正文）",
+      "paragraphs": [
+        "「给未来的自己：愿你在走了很远的路之后，依然记得站在草坡上抬头看星时的清澈与好奇。」",
+        "第一版先完整呈现「给未来的信」的场景陈设与卡片展示样式（不接后端），后续会陆续补充真实写给未来的信件正文。"
+      ],
+      "timeline": [
+        { "date": "2026 · 封存", "text": "第一封给未来的信（正文待补，静态展示样式）" },
+        { "date": "交互提示", "text": "点击红色圆顶大邮筒，放飞星光信封飘向星空" }
+      ]
+    },
+    {
+      "id": "mailbox_guestbook",
+      "title": "访客留言板（展示样式）",
+      "category": "访客来信 · 审核后公开",
+      "summary": "暖光小邮亭里的绘本风留言墙，展示审核后公开的访客明信片样式（暂未接后端）。",
+      "imagePlaceholder": "访客明信片墙展示 · 待接入收信服务",
+      "paragraphs": [
+        "未来会接入带防垃圾机制的小型收信服务，由子星亲自阅读并审核后公开展示在留言墙上。",
+        "目前如果想联系我，可以直接发邮件至 xuanmaosen@gmail.com，或在微信公众号搜索「子星的思绪」。"
+      ],
+      "timeline": [
+        { "date": "展示样式", "text": "「沿着草坡走过一圈，像翻完一本温暖的绘本。」（静态示例）" },
+        { "date": "邮箱联系", "text": "xuanmaosen@gmail.com" },
+        { "date": "公众号", "text": "子星的思绪" }
+      ]
+    }
+  ],
+  "signposts": []
+}

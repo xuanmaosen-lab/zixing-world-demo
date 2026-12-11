@@ -1,0 +1,109 @@
+{
+  "id": "ai_lab",
+  "folderName": "AiLab",
+  "displayName": "AI 实验室",
+  "tagline": "从想法，到真正能用的 AI 产品与工作流。",
+  "sceneName": "Planet_ai_lab",
+  "bundleName": "planet_ai_lab.bundle",
+  "radius": 40.0,
+  "outfitId": "cyan_jacket",
+  "bgmMood": "lab",
+  "status": "ready",
+  "items": [
+    {
+      "id": "lab_skills",
+      "title": "Skill 卡牌墙（11+2 张工作流卡）",
+      "category": "核心小互动 · 工作流沉淀",
+      "summary": "11 张「自媒体工作流」卡 + 1 张匿名「保险内容出图」卡 + 压轴「搭建个人世界」卡。可直接点击墙上任意卡牌抽出翻面！",
+      "imagePlaceholder": "Skill 卡牌墙交互演示图 · 待补",
+      "paragraphs": [
+        "把反复使用的 AI 提示词、工具链与验证步骤沉淀成可复用的 Skill 模块：覆盖自媒体科普账号的选题日报、账号定位、表达口吻、开头设计、IP 视频、Vlog 叙事、讲解道具、使用情境、视频分析、获客视频、档案维护共 11 项完整工作流。",
+        "另收录 1 张匿名化的保险内容工作台出图 Skill（已隐藏客户名称与 logo），以及即将解锁的压轴卡「搭建个人世界」。第一版暂不展示漫剧提示词卡。"
+      ],
+      "timeline": [
+        { "date": "自媒体流 ×11", "text": "选题日报 / 账号定位 / 表达口吻 / 开头设计 / IP 视频 / Vlog / 讲解道具 / 使用情境 / 视频分析 / 获客视频 / 档案维护" },
+        { "date": "内容制作 ×1", "text": "某保险内容工作台出图 Skill（匿名化，保留独立排字流程）" },
+        { "date": "压轴待解锁", "text": "「搭建个人世界」Skill —— 沉淀本个人星球完整构建流程" }
+      ]
+    },
+    {
+      "id": "lab_hawkeye",
+      "title": "羽毛球鹰眼复盘系统",
+      "category": "独立项目 · 计算机视觉",
+      "summary": "用单机位视频，把一堂羽毛球训练课变成可回看的姿态、轨迹与热区复盘报告。",
+      "imagePlaceholder": "鹰眼轨迹与热区实拍截图 · 待补",
+      "paragraphs": [
+        "独立开发的 Side Project：针对业余羽毛球训练难以量化复盘的问题，完成姿态识别、球场坐标映射、移动轨迹、落点热区与训练建议报告。",
+        "在规范拍摄条件下，60 分钟训练课复盘报告生成 ≤5 分钟，轨迹偏差 <15cm，关键点 PCK 约 90%（面向训练复盘，不作为专业赛事判罚工具）。这段经历串联起羽毛球星、创业街区球馆与 AI 实验室。"
+      ],
+      "timeline": [
+        { "date": "2026.06–07", "text": "独立完成视觉识别、球场映射与复盘看板原型" },
+        { "date": "在线体验", "text": "https://good-badminton-training.onrender.com（演示视频待补）" }
+      ]
+    },
+    {
+      "id": "lab_caretalk",
+      "title": "CareTalk · 健康记录陪伴",
+      "category": "独立项目 · 全栈开发",
+      "summary": "把日常对话中的健康信息，自动提取整理成可确认的记录卡片并同步看板。",
+      "imagePlaceholder": "CareTalk 界面截图 · 待补",
+      "paragraphs": [
+        "独立全栈开发的 AI 角色陪伴与健康记录应用：通过自然对话提取结构化健康信息，生成一目了然的确认卡片，单次记录时间从约 40 秒缩短到 10 秒以内。",
+        "概念到上线约 1 个月；种子用户 7 日健康记录留存 60%+，结构化提取准确率 85%+（指标来自简历，样本与统计周期待补）。"
+      ],
+      "timeline": [
+        { "date": "2026.06–07", "text": "独立全栈设计并上线对话陪伴与健康记录看板" },
+        { "date": "在线体验", "text": "https://trovetalk.cn/（需邀请码，界面实拍待补）" }
+      ]
+    },
+    {
+      "id": "lab_localcut",
+      "title": "本地口播自动剪辑",
+      "category": "独立项目 · 音视频工作流",
+      "summary": "把导入、本地转录、模型剪辑建议、人工审核和导出 MP4/SRT 串成一条本地流程。",
+      "imagePlaceholder": "剪辑前后对比视频演示 · 待补",
+      "paragraphs": [
+        "面向中文口播创作者的本地自动剪辑原型：自动识别静音停顿、口癖和重复段落并给出初剪建议，同时保留人工审核与一键恢复删除片段的能力。",
+        "在 AI 实验室展台上点击「口播自动剪辑」屏幕，可直接切换体验剪辑前（18:42）与剪辑后（06:15）的对比画面。"
+      ],
+      "timeline": [
+        { "date": "核心能力", "text": "本地转录 → 模型剪辑建议 → 人工审核 → 导出 MP4 与 SRT" },
+        { "date": "演示素材", "text": "完整前后对比实录视频 · 待补" }
+      ]
+    },
+    {
+      "id": "lab_enterprise",
+      "title": "场馆通用 AI 中台 & 传统企业智能体",
+      "category": "公司项目 · 某 AI 公司 · FDE 交付",
+      "summary": "面向线下场馆与传统企业的统一知识底座、RAG 检索、多智能体与私有化交付。",
+      "imagePlaceholder": "架构与指标说明（公司项目仅文字展示）",
+      "paragraphs": [
+        "【场馆通用型 AI 中台】在某 AI 公司构建「统一知识底座 + RAG 检索 + 场景 Agent」三级架构，引入 120+ golden case 评测与知识飞轮：检索准确率 73% → 91%，自动回复准确率 95%+，知识更新周期 3 天 → 4 小时。",
+        "【传统企业智能体】覆盖智能问答、报告生成、合同审核、设备检修助手与智能问数，采用离线/在线双链路、混合检索与切片级权限过滤：检索准确率 >90%，首响 <2 秒，合同审核单份 <12 分钟。"
+      ],
+      "timeline": [
+        { "date": "2024.08–2026.03", "text": "场馆通用型 AI 中台 · 自助解决率 78%，响应 5 分钟 → 6 秒" },
+        { "date": "2025.04–2026.01", "text": "传统企业智能体 · 合同审核日均 120+ 份，准召率 >85%" }
+      ]
+    },
+    {
+      "id": "lab_marketing",
+      "title": "AI Marketing · 多模态营销工作台",
+      "category": "公司项目 · 某 AI 公司 · 产品负责",
+      "summary": "面向创作者和商家的多模态 AI 营销工作流，串联生文、生图、海报与图生视频。",
+      "imagePlaceholder": "AI Marketing V1.0 / V2.0 工作台截图 · 待补",
+      "paragraphs": [
+        "在某 AI 公司负责产品规划、ComfyUI 工作流封装、多 Agent 协作（选题 → 文案 → 生图排版 → 审核）以及评测与归因闭环。",
+        "累计服务 9000+ 用户，单篇图文制作耗时从 60 分钟压缩至 2 分钟，生成结果可用率由 60% 提升至 92%（统计周期待补）。"
+      ],
+      "timeline": [
+        { "date": "V1.0 在线", "text": "https://ai-marketing-agent-nsd5.onrender.com（需校验登录）" },
+        { "date": "V2.0 在线", "text": "https://aimarketing-4fi2.onrender.com（公开页面，实拍截图待补）" }
+      ]
+    }
+  ],
+  "signposts": [
+    { "id": "lab_to_badminton", "label": "路牌 · 前往羽毛球（鹰眼联动）", "targetPlanetId": "badminton" },
+    { "id": "lab_to_founder", "label": "路牌 · 前往创业街区", "targetPlanetId": "founder_street" }
+  ]
+}
